@@ -510,6 +510,7 @@ hall_imgs[3] += ''.join(itag(u, t) for x in SER for u, t in (
 hall_imgs[3] += ''.join(itag(u, f'Знаки цифрового антропогенеза, {SER_A}, Московский союз художников')
     for u in (COVER, BOX, 'img/works/mamchur-yuriy-znaki-tsifrovogo-antropogeneza-seriya-moskovskiy-soyuz-khudozhnikov.jpg'))
 imgs = ''.join(itag(p['photo'], f'{p["n"]}, художник, Московский союз художников') for p in P if p.get('photo'))
+imgs += itag('img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg', 'Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников')
 hall_urls = ''.join(
     f'  <url>\n    <loc>{URL}{h["slug"]}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>{hall_imgs[h["n"]]}\n  </url>\n'
     for h in HALLS)

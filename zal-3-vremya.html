@@ -1896,7 +1896,7 @@ function openBu(i) {
   const b = BU[i];
   const prev = BU[(i - 1 + n) % n], next = BU[(i + 1) % n];
   const pic = b.frames
-    ? `<span class="bu__frames bu__frames--big">${b.frames.map((f, k) => `<img src="${buImg(f)}"${k ? ' loading="lazy"' : ''} alt="${k ? '' : 'Знак «Выбор», БУ ХЕЕВЫ (Сергей Булкин, Евгения Михеева), Московский союз художников'}"${k ? '' : ' class="f0"'} style="--fd:${k * 2.5}s">`).join('')}</span>`
+    ? `<span class="bu__frames bu__frames--big">${b.frames.map((f, k) => `<img src="${buImg(f)}"${k ? ' loading="lazy"' : ''} alt="Знак «${b.t}»${k ? ', вариант ' + k : ''}, БУ ХЕЕВЫ (Сергей Булкин, Евгения Михеева), Московский союз художников"${k ? '' : ' class="f0"'} style="--fd:${k * 2.5}s">`).join('')}</span>`
     : `<picture><source type="image/webp" srcset="${buImg(b.slug).replace(/\.jpg$/, '.webp')}"><img src="${buImg(b.slug)}" alt="Знак «${b.t}», БУ ХЕЕВЫ (Сергей Булкин, Евгения Михеева), Московский союз художников"></picture>`;
   body.innerHTML = `
     <article class="entry entry--bu">
