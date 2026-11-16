@@ -1282,6 +1282,7 @@ section { padding-block: 88px; }
 .sec-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 12px 32px; margin-bottom: 44px; }
 .sec-head h2 { font-size: clamp(38px, 6vw, 76px); line-height: 1.22; text-decoration: underline; text-decoration-thickness: 6px; text-underline-offset: 10px; text-decoration-skip-ink: none; }
 .sec-head p { margin: 0; max-width: 34ch; font-style: italic; font-size: 20px; }
+@media (min-width: 900px) { .route .sec-head p { max-width: none; white-space: nowrap; } }
 
 /* manifest */
 .manifest .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 72px; }
