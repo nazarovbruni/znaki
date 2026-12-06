@@ -9,6 +9,7 @@ import json, os, re, shutil, subprocess, sys, datetime
 from PIL import Image
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from halls import HALLS, SPEC, ROUTE_TITLE, ROUTE_INTRO, shape_svg
+NH = len(HALLS)
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SITE = os.path.join(ROOT, 'site')
@@ -163,13 +164,15 @@ def rcard(h, go, tag='a'):
     th = ''.join(f'<li><img src="{u}" alt="" loading="lazy" decoding="async" data-thumb></li>' for u in h['thumbs']) if spec else thumbs(h['n'])
     return (f'<a class="rcard{" rcard--spec" if spec else ""}" href="{h["slug"]}">'
             + shape_svg(h['shape'], h['roman'] if not spec else '')
+            + (f'<span class="rcard__badge">{h["badge"]}</span>' if h.get('badge') else '')
             + f'<span class="rcard__k">{k}</span><span class="rcard__t">{h["title"]}</span>'
             + f'<span class="rcard__line">{h["line"]}</span>'
             + f'<ul class="rcard__thumbs" aria-hidden="true">{th}</ul>'
             + f'<span class="rcard__go"><span>{h["sub"]}</span><em>{go}<b aria-hidden="true">→</b></em></span></a>')
 total_signs = len([w for w in W0 if not w.get('series')]) + len(res['SER']) + len(res['BU'])
+page = re.sub(r'Знак <span>№&nbsp;\d+</span>', 'Знак <span>№&nbsp;%d</span>' % (total_signs + 1), page)
 route_html = ('<section class="route" id="gallery" aria-labelledby="g-h">\n  <div class="wrap">\n'
-    f'    <div class="sec-head"><h2 id="g-h">{ROUTE_TITLE}</h2><p>Три зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>\n'
+    f'    <div class="sec-head"><h2 id="g-h">{ROUTE_TITLE}</h2><p>Четыре зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>\n'
     f'    <p class="route__intro">{ROUTE_INTRO}</p>\n    <h3 class="route__expo">Экспозиция</h3>\n    <ol class="route__list">\n'
     + ''.join(f'      <li>{rcard(h, "Войти в зал")}</li>\n' for h in HALLS)
     + f'      <li>{rcard(SPEC, "Открыть спецпроект")}</li>\n    </ol>\n  </div>\n</section>')
@@ -192,7 +195,7 @@ def grid_fill(h):
     n = h['n']
     k = len(hall_works(n))
     slots = (3 - k % 3) % 3
-    nxt = HALLS[n] if n < 3 else SPEC
+    nxt = HALLS[n] if n < NH else SPEC
     cards = [(nxt['slug'], shape_svg(nxt['shape'], nxt['roman'] if nxt is not SPEC else ''), 'Дальше', (f'Зал {nxt["roman"]} · ' if nxt is not SPEC else '') + nxt['title'], nxt['sub']),
              ('./#gallery', '<span class="gnav__home" aria-hidden="true">⌂</span>', 'Все залы', 'Маршрут выставки', 'Фойе и карта залов')]
     return ''.join(f'<li class="card card--gnav"><a class="card__link" href="{u}"><div class="plate gnav">{sv}</div>'
@@ -206,14 +209,29 @@ def hall_top(h):
             f'<a class="crumbs__back" href="./"><b aria-hidden="true">←</b>Фойе</a><ol class="hswitch">{sw}</ol></div></nav>\n'
             f'<header class="hallhead"><div class="wrap">{shape_svg(h["shape"], h["roman"])}<div class="hallhead__text">'
             f'<p class="hallhead__k">Зал {h["roman"]} · {hall_count(h["n"])}</p><h1>{h["title"]}</h1>'
-            f'<p class="hallhead__sub">{h["sub"]}</p><p class="hallhead__lead">{h["lead"]}</p>{concept}'
+            f'<p class="hallhead__sub">{h["sub"]}</p><p class="hallhead__lead">{h["lead"]}</p>{concept}{community(h)}'
             f'</div></div></header>')
+def community(h):
+    c = h.get('community')
+    if not c:
+        return ''
+    names = []
+    for i, w in hall_works(h['n']):
+        if w['a'] not in names:
+            names.append(w['a'])
+    who = ''.join(f'<li>{a}</li>' for a in names)
+    return (f'<aside class="community" aria-label="{c["name"]}"><a class="community__logo" href="{c["url"]}" target="_blank" rel="noopener">'
+            f'<img src="img/glubina-gallery-logo.png" alt="Галерея и арт-сообщество «Глубина»" width="246" height="192" loading="lazy"></a>'
+            f'<div><p class="community__k">{c["name"]}</p><p class="community__t">{c["text"]}</p>'
+            f'<p class="community__k">Художники зала</p><ul class="community__who">{who}</ul>'
+            f'<p class="community__more">Экспозиция пополняется — в зале будут работы шести художников «Глубины».</p>'
+            f'<a class="community__go" href="{c["url"]}" target="_blank" rel="noopener">galleryglubina.ru <b aria-hidden="true">↗</b></a></div></aside>')
 def hall_next(h):
     n = h['n']
-    nxt = HALLS[n] if n < 3 else SPEC
+    nxt = HALLS[n] if n < NH else SPEC
     prev = HALLS[n - 2] if n > 1 else None
-    eyebrow = 'Следующий зал' if n < 3 else 'Дальше — спецпроект'
-    go = f'Перейти в Зал {nxt["roman"]}' if n < 3 else 'Открыть спецпроект'
+    eyebrow = 'Следующий зал' if n < NH else 'Дальше — спецпроект'
+    go = f'Перейти в Зал {nxt["roman"]}' if n < NH else 'Открыть спецпроект'
     more = (f'<a href="{prev["slug"]}">← Зал {prev["roman"]} · {prev["title"]}</a>' if prev else '') + \
            '<a href="./">Фойе</a><a href="./#authors">Авторы</a><a href="./#curator">От куратора</a>'
     more = '<a href="./#authors">Авторы</a><a href="./#curator">От куратора</a>'
@@ -253,7 +271,7 @@ hall_of = {i + 1: w.get('hall') for i, w in enumerate(W0)}
 def top_menu(h):
     items = '<li><a href="./">← Фойе</a></li>' + ''.join(f'<li><a href="{x["slug"]}">Зал {x["roman"]} · {x["title"]}</a></li>' for x in HALLS) + f'<li><a href="{SPEC["slug"]}">{SPEC["title"]}</a></li>'
     return re.sub(r'(<nav aria-label=")Разделы(">\s*<ul>).*?(</ul>)', lambda m: m.group(1) + 'Залы выставки' + m.group(2) + items + m.group(3), h, count=1, flags=re.S)
-CTA_NEXT = {1: ('Зал II · Вокруг', 'Зал II'), 2: ('Зал III · Время', 'Зал III'), 3: ('Спецпроект «Бухейпроект»', 'Дальше')}
+CTA_NEXT = {1: ('Зал II · Вокруг', 'Зал II'), 2: ('Зал III · Время', 'Зал III'), 3: ('Зал IV · Глубина', 'Зал IV'), 4: ('Спецпроект «Бухейпроект»', 'Дальше')}
 hall_pages = {}
 for h in HALLS:
     n = h['n']
@@ -266,7 +284,7 @@ for h in HALLS:
     hp = hp.replace('<section class="gallery" id="gallery"', '<section class="gallery" id="znaki-zala"', 1)
     hp = top_menu(hp)
     hp = hp.replace('<main id="top">', f'<main id="top" data-hall="{n}">', 1)
-    nxt = HALLS[n]['slug'] if n < 3 else SPEC['slug']
+    nxt = HALLS[n]['slug'] if n < NH else SPEC['slug']
     lng, sh = CTA_NEXT[n]
     hp = re.sub(r'<a class="cta" id="cta" href="[^"]*">.*?</a>',
         f'<a class="cta" href="{nxt}"><b aria-hidden="true">→</b><span><span class="cta__long">{lng}</span><span class="cta__short">{sh}</span></span></a>', hp, count=1, flags=re.S)

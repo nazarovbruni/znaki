@@ -128,6 +128,9 @@
     },
     {
      "@id": "https://nazarovbruni.github.io/znaki/#artist-13"
+    },
+    {
+     "@id": "https://nazarovbruni.github.io/znaki/#artist-14"
     }
    ],
    "sponsor": {
@@ -193,6 +196,9 @@
     },
     {
      "@id": "https://nazarovbruni.github.io/znaki/zal-3-vremya.html#znak-20"
+    },
+    {
+     "@id": "https://nazarovbruni.github.io/znaki/zal-4-glubina.html#znak-23"
     },
     {
      "@id": "https://nazarovbruni.github.io/znaki/zal-3-vremya.html#digital"
@@ -485,6 +491,21 @@
     }
    ],
    "image": "https://nazarovbruni.github.io/znaki/img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov.jpg"
+  },
+  {
+   "@type": "Person",
+   "@id": "https://nazarovbruni.github.io/znaki/#artist-14",
+   "name": "Светлана Смирнова",
+   "description": "Светлана Смирнова — живописец, современный русский импрессионист. Продолжает традицию Ван Гога, Матисса и Клода Моне и создаёт свою версию импрессионизма: свободно «играет» цветом и умеет передать живое состояние природы. Главные темы её работ — люди и природа. Публичности предпочитает мастерскую: за 36 лет творческого уединения написала более 200 работ.",
+   "memberOf": {
+    "@id": "https://nazarovbruni.github.io/znaki/#msh"
+   },
+   "jobTitle": "Художник",
+   "image": "https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg",
+   "sameAs": [
+    "https://galleryglubina.ru",
+    "https://artsmir.ru"
+   ]
   },
   {
    "@type": "VisualArtwork",
@@ -823,6 +844,22 @@
    },
    "image": "https://nazarovbruni.github.io/znaki/img/works/ostrovskiy-ivan-inostrannyy-agent-moskovskiy-soyuz-khudozhnikov.jpg",
    "description": "Клеймо «Иностранный агент» означает принадлежность отмеченного им субъекта к лицам, чья деятельность находится под наблюдением, финансируется извне и требует контроля со стороны государственных органов, поскольку может быть направлена против государства."
+  },
+  {
+   "@type": "VisualArtwork",
+   "@id": "https://nazarovbruni.github.io/znaki/zal-4-glubina.html#znak-23",
+   "name": "Знак «Тишина»",
+   "url": "https://nazarovbruni.github.io/znaki/zal-4-glubina.html#znak-23",
+   "creator": {
+    "@id": "https://nazarovbruni.github.io/znaki/#artist-14"
+   },
+   "artform": "Плакат",
+   "inLanguage": "ru",
+   "isPartOf": {
+    "@id": "https://nazarovbruni.github.io/znaki/#exhibition"
+   },
+   "image": "https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg",
+   "description": "Тишину, которая наступает, когда уходит лето. Летом этот знак несёт ночное дежурство. Дача, распахнутое окно, тёплый воздух, пахнущий травой, и тонкий звон над самым ухом, от которого не спасает даже одеяло. Короткий треск ракетки — и снова тихо. До следующего комара. Зима. Небо белое, как чистый лист, а в красном круге застыл последний комар — в зимней шапочке, с лапкой у хоботка: «Тсс…». Запрет победил: вокруг ни звука. Но торжества в этой тишине нет, есть только тень улыбки. Так улыбаются, когда находят в кармане зимнего пальто забытую летнюю ракушку."
   },
   {
    "@type": "CreativeWorkSeries",
@@ -1836,6 +1873,18 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .route__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .rcard { position: relative; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px 24px; align-content: start; height: 100%; text-decoration: none; color: inherit; border: 2px solid var(--ink); border-radius: 22px; padding: 28px; background: var(--paper); box-shadow: 0 8px 0 var(--ink); transition: box-shadow .25s, transform .25s; }
 .rcard .hshape { grid-row: span 3; width: 96px; }
+.rcard__badge { position: absolute; top: -15px; right: 22px; padding: 5px 14px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 13px; letter-spacing: .04em; white-space: nowrap; }
+.portrait__tag { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 12px; letter-spacing: .04em; z-index: 2; }
+.community { margin-top: 32px; display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px 28px; align-items: start; padding: 26px; border: 2px solid #0f3d6e; border-radius: 20px; background: #eef4fa; }
+.community__logo { display: block; background: #0f3d6e; border-radius: 14px; padding: 12px; }
+.community__logo img { display: block; width: 100%; height: auto; }
+.community__k { margin: 0 0 6px; font-family: var(--ui); font-weight: 600; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #0f3d6e; }
+.community__t { margin: 0 0 18px; font-size: 17px; line-height: 1.5; }
+.community__who { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.community__who li { padding: 6px 14px; border: 1.5px solid #0f3d6e; border-radius: 999px; font-family: var(--ui); font-weight: 600; font-size: 15px; background: #fff; }
+.community__more { margin: 0 0 14px; font-size: 15px; color: var(--muted); }
+.community__go { font-family: var(--ui); font-weight: 600; font-size: 16px; color: #0f3d6e; }
+@media (max-width: 620px) { .community { grid-template-columns: 1fr; padding: 20px; } .community__logo { width: 110px; } }
 .rcard__k { font-family: var(--ui); font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
 .rcard__t { font-family: var(--display); font-weight: 900; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.05; }
 .rcard__line { font-size: 17px; line-height: 1.5; }
@@ -2043,7 +2092,7 @@ main { overflow-x: clip; }
 <main id="top">
   <div class="spacer" aria-hidden="true"></div>
   <div class="hero wrap">
-    <span class="sticker s1 pop" style="--d:700ms">36 знаков · 13 художников</span>
+    <span class="sticker s1 pop" style="--d:700ms">37 знаков · 14 художников</span>
     <span class="sticker sticker--ink s2 pop" style="--d:950ms">Секция плаката МСХ</span>
     <p class="label hero__eyebrow">Виртуальная выставка</p>
     <h1 class="signs"><span class="sr-only">ЗНАКИ — виртуальная выставка Секции плаката Московского союза художников (МОСХ), куратор Юлия Назар</span>
@@ -2093,13 +2142,14 @@ main { overflow-x: clip; }
 
 <section class="route" id="gallery" aria-labelledby="g-h">
   <div class="wrap">
-    <div class="sec-head"><h2 id="g-h">Маршрут выставки</h2><p>Три зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>
-    <p class="route__intro">Выставка устроена как дорога, а залы — как типы дорожных знаков. Круг запрещает и предписывает, треугольник предупреждает, квадрат сообщает, ромб ведёт по главной дороге. Каждая форма задаёт свой угол зрения: внутрь человека, на мир вокруг, на время, в котором мы живём. Идите по порядку или начните с любого зала.</p>
+    <div class="sec-head"><h2 id="g-h">Маршрут выставки</h2><p>Четыре зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>
+    <p class="route__intro">Выставка устроена как дорога, а залы — как типы дорожных знаков. Круг запрещает и предписывает, треугольник предупреждает, квадрат сообщает, восьмиугольник велит остановиться, ромб ведёт по главной дороге. Каждая форма задаёт свой угол зрения: внутрь человека, на мир вокруг, на время, в котором мы живём, и вглубь — под поверхность. Идите по порядку или начните с любого зала.</p>
     <h3 class="route__expo">Экспозиция</h3>
     <ol class="route__list">
       <li><a class="rcard" href="zal-1-vnutri.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff" stroke="#d7141a" stroke-width="24"/><text x="100" y="130" text-anchor="middle" font-size="86" fill="#000">I</text></svg><span class="rcard__k">Зал I · 7 знаков</span><span class="rcard__t">Внутри</span><span class="rcard__line">Знаки для того, что происходит в человеке: присутствие, озарение, связь, память.</span><ul class="rcard__thumbs" aria-hidden="true"><li><picture><source type="image/webp" srcset="img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov.webp 876w" sizes="72px"><img src="img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Всё хорошо. Ангел в пустоте», Юлия Назар" loading="lazy" decoding="async" data-thumb width="876" height="1280"></picture></li><li><picture><source type="image/webp" srcset="img/works/kuplevatskiy-viktor-insight-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/kuplevatskiy-viktor-insight-moskovskiy-soyuz-khudozhnikov.webp 600w" sizes="72px"><img src="img/works/kuplevatskiy-viktor-insight-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Insight», Виктор Куплевацкий" loading="lazy" decoding="async" data-thumb width="600" height="600"></picture></li><li><picture><source type="image/webp" srcset="img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov-card-240.webp 240w, img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov-card-800.webp 800w, img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov-card.webp 1079w" sizes="72px"><img src="img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov-card.jpg" alt="Знак «Самопознание. Путь в небо», Анна Смоляницкая" loading="lazy" decoding="async" data-thumb width="1079" height="1280"></picture></li></ul><span class="rcard__go"><span>Знаки чувств и состояний</span><em>Войти в зал<b aria-hidden="true">→</b></em></span></a></li>
       <li><a class="rcard" href="zal-2-vokrug.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 14 L190 180 L10 180 Z" fill="#fff" stroke="#d7141a" stroke-width="18" stroke-linejoin="round"/><text x="100" y="160" text-anchor="middle" font-size="62" fill="#000">II</text></svg><span class="rcard__k">Зал II · 6 знаков</span><span class="rcard__t">Вокруг</span><span class="rcard__line">Знаки мест, где мир требует внимания: стихия, граница, дорога, скрытая сила.</span><ul class="rcard__thumbs" aria-hidden="true"><li><picture><source type="image/webp" srcset="img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov-800.webp 800w, img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov.webp 1400w" sizes="72px"><img src="img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Глушь немая», Измаил Бадоев" loading="lazy" decoding="async" data-thumb width="1400" height="998"></picture></li><li><picture><source type="image/webp" srcset="img/works/badoev-izmail-ptitsa-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/badoev-izmail-ptitsa-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/badoev-izmail-ptitsa-moskovskiy-soyuz-khudozhnikov.webp 624w" sizes="72px"><img src="img/works/badoev-izmail-ptitsa-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Птица», Измаил Бадоев" loading="lazy" decoding="async" data-thumb width="624" height="1200"></picture></li><li><picture><source type="image/webp" srcset="img/works/kuplevatskiy-viktor-deti-begut-ot-grozy-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/kuplevatskiy-viktor-deti-begut-ot-grozy-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/kuplevatskiy-viktor-deti-begut-ot-grozy-moskovskiy-soyuz-khudozhnikov.webp 670w" sizes="72px"><img src="img/works/kuplevatskiy-viktor-deti-begut-ot-grozy-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Дети бегут от грозы», Виктор Куплевацкий" loading="lazy" decoding="async" data-thumb width="670" height="375"></picture></li></ul><span class="rcard__go"><span>Знаки мест и ситуаций</span><em>Войти в зал<b aria-hidden="true">→</b></em></span></a></li>
       <li><a class="rcard" href="zal-3-vremya.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><rect x="10" y="10" width="180" height="180" rx="14" fill="#000"/><text x="100" y="128" text-anchor="middle" font-size="76" fill="#fff">III</text></svg><span class="rcard__k">Зал III · 12 знаков</span><span class="rcard__t">Время</span><span class="rcard__line">Знаки эпохи, у которой ещё нет словаря: технологии, медиа, страх, клеймо.</span><ul class="rcard__thumbs" aria-hidden="true"><li><picture><source type="image/webp" srcset="img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov-800.webp 800w, img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov.webp 1200w" sizes="72px"><img src="img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «31 декабря», Виктор Куплевацкий" loading="lazy" decoding="async" data-thumb width="1200" height="1200"></picture></li><li><picture><source type="image/webp" srcset="img/works/smolyanitskaya-anna-ii-moskovskiy-soyuz-khudozhnikov-card-240.webp 240w, img/works/smolyanitskaya-anna-ii-moskovskiy-soyuz-khudozhnikov-card-800.webp 800w, img/works/smolyanitskaya-anna-ii-moskovskiy-soyuz-khudozhnikov-card.webp 1280w" sizes="72px"><img src="img/works/smolyanitskaya-anna-ii-moskovskiy-soyuz-khudozhnikov-card.jpg" alt="Знак «ИИ», Анна Смоляницкая" loading="lazy" decoding="async" data-thumb width="1280" height="977"></picture></li><li><picture><source type="image/webp" srcset="img/works/vasileva-linetskaya-lyudmila-smi-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/vasileva-linetskaya-lyudmila-smi-moskovskiy-soyuz-khudozhnikov-800.webp 800w, img/works/vasileva-linetskaya-lyudmila-smi-moskovskiy-soyuz-khudozhnikov.webp 1021w" sizes="72px"><img src="img/works/vasileva-linetskaya-lyudmila-smi-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «СМИ», Людмила Васильева-Линецкая" loading="lazy" decoding="async" data-thumb width="1021" height="1382"></picture></li></ul><span class="rcard__go"><span>Знаки новых явлений</span><em>Войти в зал<b aria-hidden="true">→</b></em></span></a></li>
+      <li><a class="rcard" href="zal-4-glubina.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M58 6 H142 L194 58 V142 L142 194 H58 L6 142 V58 Z" fill="#0f3d6e"/><g fill="#fff" transform="translate(100 92)"><path d="M-62 6 C-62 -8 -48 -14 -30 -14 L40 -14 C58 -14 70 -6 70 4 C70 14 58 20 40 20 L-30 20 C-48 20 -62 16 -62 6Z"/><path d="M-6 -14 L-2 -36 L22 -36 L26 -14Z"/><rect x="8" y="-52" width="4" height="18"/><rect x="8" y="-52" width="12" height="4"/><path d="M-62 6 L-76 -8 L-76 20 Z"/></g><g fill="none" stroke="#fff" stroke-width="3" opacity=".8"><circle cx="150" cy="56" r="5"/><circle cx="160" cy="38" r="3.5"/><circle cx="148" cy="24" r="2.5"/></g><text x="100" y="166" text-anchor="middle" font-size="40" fill="#fff">IV</text></svg><span class="rcard__badge">Арт-сообщество «Глубина»</span><span class="rcard__k">Зал IV · 1 знак</span><span class="rcard__t">Глубина</span><span class="rcard__line">Зал художников арт-сообщества «Глубина»: знаки того, что скрыто под поверхностью.</span><ul class="rcard__thumbs" aria-hidden="true"><li><picture><source type="image/webp" srcset="img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov-800.webp 800w, img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.webp 1200w" sizes="72px"><img src="img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg" alt="Знак «Тишина», Светлана Смирнова" loading="lazy" decoding="async" data-thumb width="1200" height="1200"></picture></li></ul><span class="rcard__go"><span>Зал художников арт-сообщества «Глубина»</span><em>Войти в зал<b aria-hidden="true">→</b></em></span></a></li>
       <li><a class="rcard rcard--spec" href="bukhei.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 L194 100 L100 194 L6 100 Z" fill="#fff" stroke="#000" stroke-width="12" stroke-linejoin="round"/><path d="M100 46 L154 100 L100 154 L46 100 Z" fill="#d7141a"/></svg><span class="rcard__k">Спецпроект · 11 знаков</span><span class="rcard__t">Бухейпроект</span><span class="rcard__line">Ромб — знак главной дороги. 11 знаков постероконцептуализма и путь «Выбора» длиной в сорок лет.</span><ul class="rcard__thumbs" aria-hidden="true"><li><picture><source type="image/webp" srcset="img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov.webp 1000w" sizes="72px"><img src="img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov.jpg" alt="" loading="lazy" decoding="async" data-thumb width="1000" height="1000"></picture></li><li><picture><source type="image/webp" srcset="img/works/bukheevy-bulkin-mikheeva-my-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/bukheevy-bulkin-mikheeva-my-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/bukheevy-bulkin-mikheeva-my-moskovskiy-soyuz-khudozhnikov.webp 1000w" sizes="72px"><img src="img/works/bukheevy-bulkin-mikheeva-my-moskovskiy-soyuz-khudozhnikov.jpg" alt="" loading="lazy" decoding="async" data-thumb width="1000" height="1000"></picture></li><li><picture><source type="image/webp" srcset="img/works/bukheevy-bulkin-mikheeva-pobeda-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/works/bukheevy-bulkin-mikheeva-pobeda-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/works/bukheevy-bulkin-mikheeva-pobeda-moskovskiy-soyuz-khudozhnikov.webp 700w" sizes="72px"><img src="img/works/bukheevy-bulkin-mikheeva-pobeda-moskovskiy-soyuz-khudozhnikov.jpg" alt="" loading="lazy" decoding="async" data-thumb width="700" height="1000"></picture></li></ul><span class="rcard__go"><span>Спецпроект БУ ХЕЕВЫХ</span><em>Открыть спецпроект<b aria-hidden="true">→</b></em></span></a></li>
     </ol>
   </div>
@@ -2127,7 +2177,7 @@ main { overflow-x: clip; }
     <button type="button" data-person="1" aria-label="Об авторе: Светлана Дёмина">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.webp 883w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg" alt="Светлана Дёмина, художник, Московский союз художников" loading="lazy" width="883" height="1200"></picture>
-        <span class="portrait__more">Читать</span>
+        <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Светлана Дёмина</span>
       </div>
     </button>
@@ -2136,7 +2186,7 @@ main { overflow-x: clip; }
     <button type="button" data-person="2" aria-label="Об авторе: Юлия Назар">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg" alt="Юлия Назар, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
-        <span class="portrait__more">Читать</span>
+        <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Юлия Назар</span>
       </div>
     </button>
@@ -2231,6 +2281,15 @@ main { overflow-x: clip; }
       </div>
     </button>
   </li>
+  <li class="person reveal" style="--d:120ms">
+    <button type="button" data-person="13" aria-label="Об авторе: Светлана Смирнова">
+      <div class="portrait">
+        <picture><source type="image/webp" srcset="img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg" alt="Светлана Смирнова, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
+        <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
+        <span class="portrait__name">Светлана Смирнова</span>
+      </div>
+    </button>
+  </li>
   <li class="person person--join reveal join--desk join--mob" style="--d:240ms">
     <a href="#contacts" aria-label="Присоединяйтесь к проекту: предложите свой знак">
       <div class="portrait">
@@ -2291,7 +2350,7 @@ main { overflow-x: clip; }
   <div class="wrap">
     <div class="call">
       <h2 class="call__title">Художники Секции плаката, <span>присоединяйтесь!</span></h2>
-      <p class="call__sub">Знак <span>№&nbsp;36</span> ждёт своего автора.</p>
+      <p class="call__sub">Знак <span>№&nbsp;38</span> ждёт своего автора.</p>
       <p class="call__text">Словарь открыт и пополняется. Если вы видите то, у&nbsp;чего ещё нет обозначения, — нарисуйте для этого знак. Пришлите работу, её название и пару строк о&nbsp;том, что она обозначает, и&nbsp;мы добавим её в&nbsp;экспозицию.</p>
       <a class="cta call__btn" href="mailto:gallery@glubinagallery.ru?subject=%D0%97%D0%BD%D0%B0%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%C2%AB%D0%97%D0%9D%D0%90%D0%9A%D0%98%C2%BB"><b aria-hidden="true">→</b>Предложить свой знак</a>
     </div>
@@ -2393,6 +2452,9 @@ const WORKS = [
     why: 'Знак создан в 2026 году. Это графема для обозначения термина на письме и для маркировки сообщений отмеченных им лиц и организаций. Его смысл — в необходимости соблюдать осторожность в общении с отмеченными субъектами и при необходимости сообщать об их потенциально опасных действиях в органы контроля.' },
   { t: 'Знаки цифрового антропогенеза', hall: 3, href: '#digital', a: 'Юрий Мамчур', img: 'img/works/mamchur-yuriy-znaki-tsifrovogo-antropogeneza-seriya-moskovskiy-soyuz-khudozhnikov.jpg', white: true, fill: true, series: 5 },
   { t: 'Бухейпроект', hall: 3, href: 'bukhei.html', label: 'Постероконцептуализм', a: 'БУ ХЕЕВЫ (Сергей Булкин и Евгения Михеева)', img: 'img/works/bukheevy-bulkin-mikheeva-bukheyproekt-seriya-moskovskiy-soyuz-khudozhnikov.jpg', white: true, fill: true, series: 11 },
+  { t: 'Тишина', hall: 4, a: 'Светлана Смирнова', img: 'img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg', anim: 'img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov-anim.webp', white: true,
+    means: 'Тишину, которая наступает, когда уходит лето. Летом этот знак несёт ночное дежурство. Дача, распахнутое окно, тёплый воздух, пахнущий травой, и тонкий звон над самым ухом, от которого не спасает даже одеяло. Короткий треск ракетки — и снова тихо. До следующего комара. Зима. Небо белое, как чистый лист, а в красном круге застыл последний комар — в зимней шапочке, с лапкой у хоботка: «Тсс…». Запрет победил: вокруг ни звука. Но торжества в этой тишине нет, есть только тень улыбки. Так улыбаются, когда находят в кармане зимнего пальто забытую летнюю ракушку.',
+    why: 'Чтобы напомнить о простой и трогательной вещи: со временем мы с теплом вспоминаем даже то, что когда-то нас сердило. Комариный звон — голос лета, его тихая упрямая песенка. В ней короткие ночи, роса под босыми ногами, дым костра и жизнь, которая звенит со всех сторон. Этот знак о том, как мелкие летние досады превращаются в милые воспоминания. Знак хранит лето до весны, словно закладка между сезонами. Он по-прежнему говорит «нельзя», но зимой его хочется прочесть иначе: «А помнишь, как было тепло? Скоро будет снова».' },
 ];
 
 const SERIES = [
@@ -2465,12 +2527,12 @@ const PEOPLE = [
     rows: [['Образование', 'Алма-Атинское художественное училище; МГАХИ им. В. И. Сурикова'],
            ['Опыт', 'печатник Московской студии шелкографии (руководитель Б. Бельский); с 2000 года — собственная мастерская: декоративно-прикладные задачи, шелкография для переноса покрытий и изобразительных композиций на стены'],
            ['Выставки', 'участник коллективных выставок']] },
-  { n: 'Светлана Дёмина', ini: 'СД', photo: 'img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
+  { n: 'Светлана Дёмина', ini: 'СД', glubina: true, photo: 'img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
     lead: 'Светлана Юрьевна Дёмина — художник и куратор. Родилась в 1973 году в Москве. Свободно работает в разных медиумах — от традиционной живописи и графики до инсталляций и перформанса.',
     rows: [['Образование', 'Московская средняя художественная школа (МСХШ); МГАХИ им. В. И. Сурикова'],
            ['Членство', 'Московский союз художников, Международный художественный фонд, Творческий союз художников России, Международная федерация художников'],
            ['Проекты', 'сосоздатель арт-сообщества и галереи Glubina, соучастник 22Gallery']] },
-  { n: 'Юлия Назар', ini: 'ЮН', photo: 'img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg',
+  { n: 'Юлия Назар', ini: 'ЮН', glubina: true, photo: 'img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg',
     lead: 'Юлия Назар — художница и куратор. Работает в живописи, перформансе и инсталляции, соединяя абстракцию и реализм. Создатель арт-сообщества «Глубина».',
     rows: [['Образование', 'МГАХИ им. В. И. Сурикова (факультет живописи); Институт проблем современного искусства, мастерская Иосифа Бакштейна; Высшая школа «Среда обучения», мастерская Арсения Жиляева'],
            ['Членство', '<a href="https://artanum.ru/" target="_blank" rel="noopener">Московский союз художников (МСХ)</a>; <a href="https://tcxp.ru/catalog/zhivopis/nazar-yuliya-nazarova-yun" target="_blank" rel="noopener">Творческий союз художников России (ТСХР)</a>'],
@@ -2540,6 +2602,15 @@ const PEOPLE = [
     rows: [['Сергей Натанович Булкин', 'родился в 1955 году в Москве. Образование высшее. Член Союза художников России и Московского союза художников с 1988 года. Участвует в выставках с 1980 года'],
            ['Евгения Авенировна Михеева', 'родилась в 1957 году в Москве. Образование высшее. Член Союза художников России и Московского союза художников с 1988 года. Участвует в выставках с 1979 года'],
            ['Теория', 'создали теорию «Постероконцептуализм» (плакат-идеограмма, плакат-проект) и разработали оригинальное направление «Тарарт» — объёмный плакат']] },
+  { n: 'Светлана Смирнова', ini: 'СС', glubina: true, photo: 'img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
+    lead: 'Светлана Смирнова — живописец, современный русский импрессионист. Продолжает традицию Ван Гога, Матисса и Клода Моне и создаёт свою версию импрессионизма: свободно «играет» цветом и умеет передать живое состояние природы. Главные темы её работ — люди и природа. Публичности предпочитает мастерскую: за 36 лет творческого уединения написала более 200 работ.',
+    rows: [['Родилась', '1967, Москва'],
+           ['Образование', 'художественно-графический факультет педагогического института (поступила в 1984 году)'],
+           ['Истоки', 'художником мечтала стать с детства; первым учителем стали акварели и графика деда'],
+           ['Сообщество', 'резидент арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>'],
+           ['Персональные выставки', '«В поисках цвета», ЦДХ (2016); «Рождение» к 870-летию Москвы, Музей современной истории России (2017); Петровский путевой дворец (2017); «Музыка цвета», МСХ (2021)'],
+           ['Групповые выставки', '«Любовь и роботы», ZAYKA SPACE (2025); «Вселенское дело», Государственный Дарвиновский музей (2025–2026); «За порогом восприятия» с арт-сообществом «Глубина», ИВ РАН (2026); «Город. Эхо улиц», галерея «Богородское» (2026)'],
+           ['Сайт', '<a href="https://artsmir.ru" target="_blank" rel="noopener">artsmir.ru</a>']] },
 ];
 
 const no = (i) => '№ ' + String(i + 1).padStart(2, '0');
@@ -2594,7 +2665,7 @@ if (peopleEl && !peopleEl.children.length) peopleEl.innerHTML = PEOPLE.map((p, i
     <button type="button" data-person="${i}" aria-label="Об авторе: ${p.n}">
       <div class="portrait">
         ${p.photo ? `<img src="${p.photo}" alt="${p.n}, художник, Московский союз художников" loading="lazy">` : p.empty ? `<span class="portrait__empty portrait__empty--q">?</span>` : `<span class="portrait__empty">Место для фото</span>`}
-        <span class="portrait__more">Читать</span>
+        <span class="portrait__more">Читать</span>${p.glubina ? '<span class="portrait__tag">Глубина</span>' : ''}
         <span class="portrait__name">${p.n}${p.group ? `<small>${p.group.join(" и ")}</small>` : ""}</span>
       </div>
     </button>
@@ -2736,7 +2807,7 @@ function openPerson(i) {
   show();
 }
 // работы автора на выставке — ссылки в залы, окно работы откроется само
-const HALL_PAGE = { 1: ['zal-1-vnutri.html', 'Зал I'], 2: ['zal-2-vokrug.html', 'Зал II'], 3: ['zal-3-vremya.html', 'Зал III'] };
+const HALL_PAGE = { 1: ['zal-1-vnutri.html', 'Зал I'], 2: ['zal-2-vokrug.html', 'Зал II'], 3: ['zal-3-vremya.html', 'Зал III'], 4: ['zal-4-glubina.html', 'Зал IV'] };
 function personWorks(p) {
   let links = WORKS.map((w, i) => [w, i]).filter(([w]) => w.a === p.n && !w.series)
     .map(([w, i]) => `<li><a href="${HALL_PAGE[w.hall][0]}#znak-${String(i + 1).padStart(2, '0')}"><strong>Знак «${w.t}»</strong><span>${HALL_PAGE[w.hall][1]} →</span></a></li>`);

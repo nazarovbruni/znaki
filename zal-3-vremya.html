@@ -1165,6 +1165,18 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .route__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
 .rcard { position: relative; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px 24px; align-content: start; height: 100%; text-decoration: none; color: inherit; border: 2px solid var(--ink); border-radius: 22px; padding: 28px; background: var(--paper); box-shadow: 0 8px 0 var(--ink); transition: box-shadow .25s, transform .25s; }
 .rcard .hshape { grid-row: span 3; width: 96px; }
+.rcard__badge { position: absolute; top: -15px; right: 22px; padding: 5px 14px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 13px; letter-spacing: .04em; white-space: nowrap; }
+.portrait__tag { position: absolute; top: 12px; left: 12px; padding: 4px 10px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 12px; letter-spacing: .04em; z-index: 2; }
+.community { margin-top: 32px; display: grid; grid-template-columns: 120px minmax(0, 1fr); gap: 20px 28px; align-items: start; padding: 26px; border: 2px solid #0f3d6e; border-radius: 20px; background: #eef4fa; }
+.community__logo { display: block; background: #0f3d6e; border-radius: 14px; padding: 12px; }
+.community__logo img { display: block; width: 100%; height: auto; }
+.community__k { margin: 0 0 6px; font-family: var(--ui); font-weight: 600; font-size: 14px; letter-spacing: .12em; text-transform: uppercase; color: #0f3d6e; }
+.community__t { margin: 0 0 18px; font-size: 17px; line-height: 1.5; }
+.community__who { list-style: none; margin: 0 0 12px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.community__who li { padding: 6px 14px; border: 1.5px solid #0f3d6e; border-radius: 999px; font-family: var(--ui); font-weight: 600; font-size: 15px; background: #fff; }
+.community__more { margin: 0 0 14px; font-size: 15px; color: var(--muted); }
+.community__go { font-family: var(--ui); font-weight: 600; font-size: 16px; color: #0f3d6e; }
+@media (max-width: 620px) { .community { grid-template-columns: 1fr; padding: 20px; } .community__logo { width: 110px; } }
 .rcard__k { font-family: var(--ui); font-weight: 600; font-size: 14px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
 .rcard__t { font-family: var(--display); font-weight: 900; font-size: clamp(26px, 3.2vw, 40px); line-height: 1.05; }
 .rcard__line { font-size: 17px; line-height: 1.5; }
@@ -1330,10 +1342,10 @@ main { overflow-x: clip; }
     <div class="nav__bar">
       <a class="nav__mark" href="./" aria-label="ЗНАКИ — в фойе выставки">ЗНАКИ<span>.</span></a>
       <nav aria-label="Залы выставки">
-        <ul><li><a href="./">← Фойе</a></li><li><a href="zal-1-vnutri.html">Зал I · Внутри</a></li><li><a href="zal-2-vokrug.html">Зал II · Вокруг</a></li><li><a href="zal-3-vremya.html" aria-current="page">Зал III · Время</a></li><li><a href="bukhei.html">Бухейпроект</a></li></ul>
+        <ul><li><a href="./">← Фойе</a></li><li><a href="zal-1-vnutri.html">Зал I · Внутри</a></li><li><a href="zal-2-vokrug.html">Зал II · Вокруг</a></li><li><a href="zal-3-vremya.html" aria-current="page">Зал III · Время</a></li><li><a href="zal-4-glubina.html">Зал IV · Глубина</a></li><li><a href="bukhei.html">Бухейпроект</a></li></ul>
       </nav>
       <div class="nav__right">
-        <a class="cta" href="bukhei.html"><b aria-hidden="true">→</b><span><span class="cta__long">Спецпроект «Бухейпроект»</span><span class="cta__short">Дальше</span></span></a>
+        <a class="cta" href="zal-4-glubina.html"><b aria-hidden="true">→</b><span><span class="cta__long">Зал IV · Глубина</span><span class="cta__short">Зал IV</span></span></a>
         <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="mmenu"><span></span><span></span></button>
       </div>
     </div>
@@ -1365,8 +1377,8 @@ main { overflow-x: clip; }
 
 <main id="top" data-hall="3">
   <div class="spacer" aria-hidden="true"></div>
-<nav class="hbar" aria-label="Залы выставки"><div class="wrap"><a class="crumbs__back" href="./"><b aria-hidden="true">←</b>Фойе</a><ol class="hswitch"><li><a href="zal-1-vnutri.html" aria-label="Зал I · Внутри">I</a></li><li><a href="zal-2-vokrug.html" aria-label="Зал II · Вокруг">II</a></li><li><a href="zal-3-vremya.html" aria-label="Зал III · Время" aria-current="page">III</a></li><li><a href="bukhei.html" aria-label="Спецпроект «Бухейпроект»">◆</a></li></ol></div></nav>
-<header class="hallhead"><div class="wrap"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><rect x="10" y="10" width="180" height="180" rx="14" fill="#000"/><text x="100" y="128" text-anchor="middle" font-size="76" fill="#fff">III</text></svg><div class="hallhead__text"><p class="hallhead__k">Зал III · 12 знаков</p><h1>Время</h1><p class="hallhead__sub">Знаки новых явлений</p><p class="hallhead__lead">Квадратный знак — информационный: он сообщает, как всё устроено здесь и сейчас. В последнем зале информация сама становится темой — время меняется быстрее, чем мы успеваем придумать ему названия.</p><p>Календарная дата, в которой единица прорастает ёлкой. Искусственный интеллект, который всё видит и слышит. СМИ, вкручивающиеся в голову, как штопор. Контакт, в котором вместо другого человека находишь собственную копию. Дипломатия, где все держат друг друга на прицеле. Состояние, для которого в языке есть только грубое слово, и клеймо, которое ставят на людей.</p><p>Это знаки эпохи, у которой ещё нет словаря. Они не утешают и не поучают — они фиксируют. Финал зала — серия Юрия Мамчура «Знаки цифрового антропогенеза»: предупреждения для человека, который меняется вместе со своими устройствами и пока не видит этих перемен.</p></div></div></header>
+<nav class="hbar" aria-label="Залы выставки"><div class="wrap"><a class="crumbs__back" href="./"><b aria-hidden="true">←</b>Фойе</a><ol class="hswitch"><li><a href="zal-1-vnutri.html" aria-label="Зал I · Внутри">I</a></li><li><a href="zal-2-vokrug.html" aria-label="Зал II · Вокруг">II</a></li><li><a href="zal-3-vremya.html" aria-label="Зал III · Время" aria-current="page">III</a></li><li><a href="zal-4-glubina.html" aria-label="Зал IV · Глубина">IV</a></li><li><a href="bukhei.html" aria-label="Спецпроект «Бухейпроект»">◆</a></li></ol></div></nav>
+<header class="hallhead"><div class="wrap"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><rect x="10" y="10" width="180" height="180" rx="14" fill="#000"/><text x="100" y="128" text-anchor="middle" font-size="76" fill="#fff">III</text></svg><div class="hallhead__text"><p class="hallhead__k">Зал III · 12 знаков</p><h1>Время</h1><p class="hallhead__sub">Знаки новых явлений</p><p class="hallhead__lead">Квадратный знак — информационный: он сообщает, как всё устроено здесь и сейчас. В этом зале информация сама становится темой — время меняется быстрее, чем мы успеваем придумать ему названия.</p><p>Календарная дата, в которой единица прорастает ёлкой. Искусственный интеллект, который всё видит и слышит. СМИ, вкручивающиеся в голову, как штопор. Контакт, в котором вместо другого человека находишь собственную копию. Дипломатия, где все держат друг друга на прицеле. Состояние, для которого в языке есть только грубое слово, и клеймо, которое ставят на людей.</p><p>Это знаки эпохи, у которой ещё нет словаря. Они не утешают и не поучают — они фиксируют. Финал зала — серия Юрия Мамчура «Знаки цифрового антропогенеза»: предупреждения для человека, который меняется вместе со своими устройствами и пока не видит этих перемен.</p></div></div></header>
   <section class="gallery" id="znaki-zala" aria-labelledby="g-h">
     <div class="wrap">
       <p class="gallery__tip"><b aria-hidden="true">↓</b>Нажмите на любой знак — откроется его история: что он обозначает и зачем понадобился</p>
@@ -1448,10 +1460,7 @@ main { overflow-x: clip; }
       </div>
     </button>
   </li>
-  <li class="card card--join reveal"><a class="card__link" href="#contacts" aria-label="Предложите свой знак">
-      <div class="plate"><span class="join__mark" aria-hidden="true">+</span><span class="join__text">Место для вашего знака</span></div>
-      <div class="card__cap"><span class="card__title">Знак № 37</span><span class="card__author">Предложите свой знак →</span></div>
-    </a></li>  </ul>
+      </ul>
     </div>
   </section>
   <section class="digital" id="digital" aria-labelledby="d-h">
@@ -1525,7 +1534,7 @@ main { overflow-x: clip; }
       </figure>
     </div>
   </section>
-<section class="hnext" aria-label="Переход между залами"><div class="wrap"><div class="hall-all"><p class="hall-all__t">Куда дальше · все залы выставки</p><ol><li><a class="hall-mini" href="zal-1-vnutri.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff" stroke="#d7141a" stroke-width="24"/><text x="100" y="130" text-anchor="middle" font-size="86" fill="#000">I</text></svg><span><em>Зал I</em><strong>Внутри</strong><i>Перейти →</i></span></a></li><li><a class="hall-mini" href="zal-2-vokrug.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 14 L190 180 L10 180 Z" fill="#fff" stroke="#d7141a" stroke-width="18" stroke-linejoin="round"/><text x="100" y="160" text-anchor="middle" font-size="62" fill="#000">II</text></svg><span><em>Зал II</em><strong>Вокруг</strong><i>Перейти →</i></span></a></li><li><span class="hall-mini is-here" aria-current="page"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><rect x="10" y="10" width="180" height="180" rx="14" fill="#000"/><text x="100" y="128" text-anchor="middle" font-size="76" fill="#fff">III</text></svg><span><em>Зал III</em><strong>Время</strong><i>Вы здесь</i></span></span></li><li><a class="hall-mini is-next" href="bukhei.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 L194 100 L100 194 L6 100 Z" fill="#fff" stroke="#000" stroke-width="12" stroke-linejoin="round"/><path d="M100 46 L154 100 L100 154 L46 100 Z" fill="#d7141a"/></svg><span><em>Спецпроект</em><strong>Бухейпроект</strong><i>Следующий зал →</i></span></a></li><li><a class="hall-mini hall-mini--home" href="./"><span class="hall-mini__home" aria-hidden="true">⌂</span><span><em>Фойе</em><strong>Маршрут</strong><i>Перейти →</i></span></a></li></ol></div><div class="hnext__more"><a href="./#authors">Авторы</a><a href="./#curator">От куратора</a></div></div></section>
+<section class="hnext" aria-label="Переход между залами"><div class="wrap"><div class="hall-all"><p class="hall-all__t">Куда дальше · все залы выставки</p><ol><li><a class="hall-mini" href="zal-1-vnutri.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="86" fill="#fff" stroke="#d7141a" stroke-width="24"/><text x="100" y="130" text-anchor="middle" font-size="86" fill="#000">I</text></svg><span><em>Зал I</em><strong>Внутри</strong><i>Перейти →</i></span></a></li><li><a class="hall-mini" href="zal-2-vokrug.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 14 L190 180 L10 180 Z" fill="#fff" stroke="#d7141a" stroke-width="18" stroke-linejoin="round"/><text x="100" y="160" text-anchor="middle" font-size="62" fill="#000">II</text></svg><span><em>Зал II</em><strong>Вокруг</strong><i>Перейти →</i></span></a></li><li><span class="hall-mini is-here" aria-current="page"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><rect x="10" y="10" width="180" height="180" rx="14" fill="#000"/><text x="100" y="128" text-anchor="middle" font-size="76" fill="#fff">III</text></svg><span><em>Зал III</em><strong>Время</strong><i>Вы здесь</i></span></span></li><li><a class="hall-mini is-next" href="zal-4-glubina.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M58 6 H142 L194 58 V142 L142 194 H58 L6 142 V58 Z" fill="#0f3d6e"/><g fill="#fff" transform="translate(100 92)"><path d="M-62 6 C-62 -8 -48 -14 -30 -14 L40 -14 C58 -14 70 -6 70 4 C70 14 58 20 40 20 L-30 20 C-48 20 -62 16 -62 6Z"/><path d="M-6 -14 L-2 -36 L22 -36 L26 -14Z"/><rect x="8" y="-52" width="4" height="18"/><rect x="8" y="-52" width="12" height="4"/><path d="M-62 6 L-76 -8 L-76 20 Z"/></g><g fill="none" stroke="#fff" stroke-width="3" opacity=".8"><circle cx="150" cy="56" r="5"/><circle cx="160" cy="38" r="3.5"/><circle cx="148" cy="24" r="2.5"/></g><text x="100" y="166" text-anchor="middle" font-size="40" fill="#fff">IV</text></svg><span><em>Зал IV</em><strong>Глубина</strong><i>Следующий зал →</i></span></a></li><li><a class="hall-mini" href="bukhei.html"><svg class="hshape" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 L194 100 L100 194 L6 100 Z" fill="#fff" stroke="#000" stroke-width="12" stroke-linejoin="round"/><path d="M100 46 L154 100 L100 154 L46 100 Z" fill="#d7141a"/></svg><span><em>Спецпроект</em><strong>Бухейпроект</strong><i>Перейти →</i></span></a></li><li><a class="hall-mini hall-mini--home" href="./"><span class="hall-mini__home" aria-hidden="true">⌂</span><span><em>Фойе</em><strong>Маршрут</strong><i>Перейти →</i></span></a></li></ol></div><div class="hnext__more"><a href="./#authors">Авторы</a><a href="./#curator">От куратора</a></div></div></section>
 
   <section class="section-msh" id="section" aria-labelledby="s-h">
     <div class="wrap">
@@ -1550,7 +1559,7 @@ main { overflow-x: clip; }
   <div class="wrap">
     <div class="call">
       <h2 class="call__title">Художники Секции плаката, <span>присоединяйтесь!</span></h2>
-      <p class="call__sub">Знак <span>№&nbsp;36</span> ждёт своего автора.</p>
+      <p class="call__sub">Знак <span>№&nbsp;38</span> ждёт своего автора.</p>
       <p class="call__text">Словарь открыт и пополняется. Если вы видите то, у&nbsp;чего ещё нет обозначения, — нарисуйте для этого знак. Пришлите работу, её название и пару строк о&nbsp;том, что она обозначает, и&nbsp;мы добавим её в&nbsp;экспозицию.</p>
       <a class="cta call__btn" href="mailto:gallery@glubinagallery.ru?subject=%D0%97%D0%BD%D0%B0%D0%BA%20%D0%B4%D0%BB%D1%8F%20%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B8%20%C2%AB%D0%97%D0%9D%D0%90%D0%9A%D0%98%C2%BB"><b aria-hidden="true">→</b>Предложить свой знак</a>
     </div>
@@ -1652,6 +1661,9 @@ const WORKS = [
     why: 'Знак создан в 2026 году. Это графема для обозначения термина на письме и для маркировки сообщений отмеченных им лиц и организаций. Его смысл — в необходимости соблюдать осторожность в общении с отмеченными субъектами и при необходимости сообщать об их потенциально опасных действиях в органы контроля.' },
   { t: 'Знаки цифрового антропогенеза', hall: 3, href: '#digital', a: 'Юрий Мамчур', img: 'img/works/mamchur-yuriy-znaki-tsifrovogo-antropogeneza-seriya-moskovskiy-soyuz-khudozhnikov.jpg', white: true, fill: true, series: 5 },
   { t: 'Бухейпроект', hall: 3, href: 'bukhei.html', label: 'Постероконцептуализм', a: 'БУ ХЕЕВЫ (Сергей Булкин и Евгения Михеева)', img: 'img/works/bukheevy-bulkin-mikheeva-bukheyproekt-seriya-moskovskiy-soyuz-khudozhnikov.jpg', white: true, fill: true, series: 11 },
+  { t: 'Тишина', hall: 4, a: 'Светлана Смирнова', img: 'img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg', anim: 'img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov-anim.webp', white: true,
+    means: 'Тишину, которая наступает, когда уходит лето. Летом этот знак несёт ночное дежурство. Дача, распахнутое окно, тёплый воздух, пахнущий травой, и тонкий звон над самым ухом, от которого не спасает даже одеяло. Короткий треск ракетки — и снова тихо. До следующего комара. Зима. Небо белое, как чистый лист, а в красном круге застыл последний комар — в зимней шапочке, с лапкой у хоботка: «Тсс…». Запрет победил: вокруг ни звука. Но торжества в этой тишине нет, есть только тень улыбки. Так улыбаются, когда находят в кармане зимнего пальто забытую летнюю ракушку.',
+    why: 'Чтобы напомнить о простой и трогательной вещи: со временем мы с теплом вспоминаем даже то, что когда-то нас сердило. Комариный звон — голос лета, его тихая упрямая песенка. В ней короткие ночи, роса под босыми ногами, дым костра и жизнь, которая звенит со всех сторон. Этот знак о том, как мелкие летние досады превращаются в милые воспоминания. Знак хранит лето до весны, словно закладка между сезонами. Он по-прежнему говорит «нельзя», но зимой его хочется прочесть иначе: «А помнишь, как было тепло? Скоро будет снова».' },
 ];
 
 const SERIES = [
@@ -1724,12 +1736,12 @@ const PEOPLE = [
     rows: [['Образование', 'Алма-Атинское художественное училище; МГАХИ им. В. И. Сурикова'],
            ['Опыт', 'печатник Московской студии шелкографии (руководитель Б. Бельский); с 2000 года — собственная мастерская: декоративно-прикладные задачи, шелкография для переноса покрытий и изобразительных композиций на стены'],
            ['Выставки', 'участник коллективных выставок']] },
-  { n: 'Светлана Дёмина', ini: 'СД', photo: 'img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
+  { n: 'Светлана Дёмина', ini: 'СД', glubina: true, photo: 'img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
     lead: 'Светлана Юрьевна Дёмина — художник и куратор. Родилась в 1973 году в Москве. Свободно работает в разных медиумах — от традиционной живописи и графики до инсталляций и перформанса.',
     rows: [['Образование', 'Московская средняя художественная школа (МСХШ); МГАХИ им. В. И. Сурикова'],
            ['Членство', 'Московский союз художников, Международный художественный фонд, Творческий союз художников России, Международная федерация художников'],
            ['Проекты', 'сосоздатель арт-сообщества и галереи Glubina, соучастник 22Gallery']] },
-  { n: 'Юлия Назар', ini: 'ЮН', photo: 'img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg',
+  { n: 'Юлия Назар', ini: 'ЮН', glubina: true, photo: 'img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg',
     lead: 'Юлия Назар — художница и куратор. Работает в живописи, перформансе и инсталляции, соединяя абстракцию и реализм. Создатель арт-сообщества «Глубина».',
     rows: [['Образование', 'МГАХИ им. В. И. Сурикова (факультет живописи); Институт проблем современного искусства, мастерская Иосифа Бакштейна; Высшая школа «Среда обучения», мастерская Арсения Жиляева'],
            ['Членство', '<a href="https://artanum.ru/" target="_blank" rel="noopener">Московский союз художников (МСХ)</a>; <a href="https://tcxp.ru/catalog/zhivopis/nazar-yuliya-nazarova-yun" target="_blank" rel="noopener">Творческий союз художников России (ТСХР)</a>'],
@@ -1799,6 +1811,15 @@ const PEOPLE = [
     rows: [['Сергей Натанович Булкин', 'родился в 1955 году в Москве. Образование высшее. Член Союза художников России и Московского союза художников с 1988 года. Участвует в выставках с 1980 года'],
            ['Евгения Авенировна Михеева', 'родилась в 1957 году в Москве. Образование высшее. Член Союза художников России и Московского союза художников с 1988 года. Участвует в выставках с 1979 года'],
            ['Теория', 'создали теорию «Постероконцептуализм» (плакат-идеограмма, плакат-проект) и разработали оригинальное направление «Тарарт» — объёмный плакат']] },
+  { n: 'Светлана Смирнова', ini: 'СС', glubina: true, photo: 'img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg',
+    lead: 'Светлана Смирнова — живописец, современный русский импрессионист. Продолжает традицию Ван Гога, Матисса и Клода Моне и создаёт свою версию импрессионизма: свободно «играет» цветом и умеет передать живое состояние природы. Главные темы её работ — люди и природа. Публичности предпочитает мастерскую: за 36 лет творческого уединения написала более 200 работ.',
+    rows: [['Родилась', '1967, Москва'],
+           ['Образование', 'художественно-графический факультет педагогического института (поступила в 1984 году)'],
+           ['Истоки', 'художником мечтала стать с детства; первым учителем стали акварели и графика деда'],
+           ['Сообщество', 'резидент арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>'],
+           ['Персональные выставки', '«В поисках цвета», ЦДХ (2016); «Рождение» к 870-летию Москвы, Музей современной истории России (2017); Петровский путевой дворец (2017); «Музыка цвета», МСХ (2021)'],
+           ['Групповые выставки', '«Любовь и роботы», ZAYKA SPACE (2025); «Вселенское дело», Государственный Дарвиновский музей (2025–2026); «За порогом восприятия» с арт-сообществом «Глубина», ИВ РАН (2026); «Город. Эхо улиц», галерея «Богородское» (2026)'],
+           ['Сайт', '<a href="https://artsmir.ru" target="_blank" rel="noopener">artsmir.ru</a>']] },
 ];
 
 const no = (i) => '№ ' + String(i + 1).padStart(2, '0');
@@ -1853,7 +1874,7 @@ if (peopleEl && !peopleEl.children.length) peopleEl.innerHTML = PEOPLE.map((p, i
     <button type="button" data-person="${i}" aria-label="Об авторе: ${p.n}">
       <div class="portrait">
         ${p.photo ? `<img src="${p.photo}" alt="${p.n}, художник, Московский союз художников" loading="lazy">` : p.empty ? `<span class="portrait__empty portrait__empty--q">?</span>` : `<span class="portrait__empty">Место для фото</span>`}
-        <span class="portrait__more">Читать</span>
+        <span class="portrait__more">Читать</span>${p.glubina ? '<span class="portrait__tag">Глубина</span>' : ''}
         <span class="portrait__name">${p.n}${p.group ? `<small>${p.group.join(" и ")}</small>` : ""}</span>
       </div>
     </button>
@@ -1995,7 +2016,7 @@ function openPerson(i) {
   show();
 }
 // работы автора на выставке — ссылки в залы, окно работы откроется само
-const HALL_PAGE = { 1: ['zal-1-vnutri.html', 'Зал I'], 2: ['zal-2-vokrug.html', 'Зал II'], 3: ['zal-3-vremya.html', 'Зал III'] };
+const HALL_PAGE = { 1: ['zal-1-vnutri.html', 'Зал I'], 2: ['zal-2-vokrug.html', 'Зал II'], 3: ['zal-3-vremya.html', 'Зал III'], 4: ['zal-4-glubina.html', 'Зал IV'] };
 function personWorks(p) {
   let links = WORKS.map((w, i) => [w, i]).filter(([w]) => w.a === p.n && !w.series)
     .map(([w, i]) => `<li><a href="${HALL_PAGE[w.hall][0]}#znak-${String(i + 1).padStart(2, '0')}"><strong>Знак «${w.t}»</strong><span>${HALL_PAGE[w.hall][1]} →</span></a></li>`);

@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nazarovbruni.github.io/znaki/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Измаил Бадоев, художник, Московский союз художников</image:title></image:image>
@@ -18,11 +18,12 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Людмила Васильева-Линецкая, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Константин Гераймович, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>БУ ХЕЕВЫ, художник, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Смирнова, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-1-vnutri.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Всё хорошо. Ангел в пустоте», Юлия Назар, Московский союз художников</image:title></image:image>
@@ -37,7 +38,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-2-vokrug.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Глушь немая», Измаил Бадоев, Московский союз художников</image:title></image:image>
@@ -51,7 +52,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-3-vremya.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «31 декабря», Виктор Куплевацкий, Московский союз художников</image:title></image:image>
@@ -78,8 +79,15 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/mamchur-yuriy-znaki-tsifrovogo-antropogeneza-seriya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знаки цифрового антропогенеза, Юрий Мамчур, Московский союз художников</image:title></image:image>
   </url>
   <url>
+    <loc>https://nazarovbruni.github.io/znaki/zal-4-glubina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина», Светлана Смирнова, Московский союз художников</image:title></image:image>
+  </url>
+  <url>
     <loc>https://nazarovbruni.github.io/znaki/bukhei.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Выбор», БУ ХЕЕВЫ (Сергей Булкин, Евгения Михеева), Московский союз художников</image:title></image:image>
