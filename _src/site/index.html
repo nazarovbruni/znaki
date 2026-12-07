@@ -714,6 +714,14 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .curator cite a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .curator cite a:hover { color: var(--signal); }
 .route__list { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px; }
+.route__spec { grid-column: 1 / -1; }
+@media (min-width: 901px) {
+  .route__spec .rcard { grid-template-columns: 96px minmax(0, 1fr) auto; column-gap: 32px; }
+  .route__spec .rcard__k, .route__spec .rcard__t, .route__spec .rcard__line { grid-column: 2; }
+  .route__spec .rcard__line { max-width: 56ch; }
+  .route__spec .rcard__thumbs { grid-column: 3; grid-row: 1 / span 3; align-self: center; margin: 0; gap: 14px; }
+  .route__spec .rcard__thumbs li { width: 112px; height: 112px; }
+}
 .rcard { position: relative; display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 8px 24px; align-content: start; height: 100%; text-decoration: none; color: inherit; border: 2px solid var(--ink); border-radius: 22px; padding: 28px; background: var(--paper); box-shadow: 0 8px 0 var(--ink); transition: box-shadow .25s, transform .25s; }
 .rcard .hshape { grid-row: span 3; width: 96px; }
 .rcard__badge { position: absolute; top: -15px; right: 22px; padding: 5px 14px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 13px; letter-spacing: .04em; white-space: nowrap; }

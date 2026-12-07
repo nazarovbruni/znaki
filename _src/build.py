@@ -175,7 +175,7 @@ route_html = ('<section class="route" id="gallery" aria-labelledby="g-h">\n  <di
     f'    <div class="sec-head"><h2 id="g-h">{ROUTE_TITLE}</h2><p>Четыре зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>\n'
     f'    <p class="route__intro">{ROUTE_INTRO}</p>\n    <h3 class="route__expo">Экспозиция</h3>\n    <ol class="route__list">\n'
     + ''.join(f'      <li>{rcard(h, "Войти в зал")}</li>\n' for h in HALLS)
-    + f'      <li>{rcard(SPEC, "Открыть спецпроект")}</li>\n    </ol>\n  </div>\n</section>')
+    + f'      <li class="route__spec">{rcard(SPEC, "Открыть спецпроект")}</li>\n    </ol>\n  </div>\n</section>')
 def hall_artists(n):
     cnt = {}
     for i, w in hall_works(n):
