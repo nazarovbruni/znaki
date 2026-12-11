@@ -170,6 +170,7 @@ def rcard(h, go, tag='a'):
             + f'<ul class="rcard__thumbs" aria-hidden="true">{th}</ul>'
             + f'<span class="rcard__go"><span>{h["sub"]}</span><em>{go}<b aria-hidden="true">→</b></em></span></a>')
 total_signs = len([w for w in W0 if not w.get('series')]) + len(res['SER']) + len(res['BU'])
+page = re.sub(r'<strong>\d+ художников выставки</strong>', '<strong>%d художников выставки</strong>' % page.count("ini: '"), page)
 page = re.sub(r'Знак <span>№&nbsp;\d+</span>', 'Знак <span>№&nbsp;%d</span>' % (total_signs + 1), page)
 route_html = ('<section class="route" id="gallery" aria-labelledby="g-h">\n  <div class="wrap">\n'
     f'    <div class="sec-head"><h2 id="g-h">{ROUTE_TITLE}</h2><p>Четыре зала и спецпроект. Нажмите на зал, чтобы войти.</p></div>\n'

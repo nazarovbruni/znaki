@@ -1062,6 +1062,7 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .xmap ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .xmap a { display: inline-flex; align-items: center; gap: 8px; color: var(--paper); text-decoration: none; border: 1.5px solid var(--paper); border-radius: 999px; padding: 9px 16px; font-family: var(--ui); font-weight: 600; font-size: 16px; }
 .xmap a i { font-style: normal; color: #ff5a5f; }
+.xmap a i.xmap__oct { display: inline-block; width: .8em; height: .8em; background: #4f8fd6; clip-path: polygon(29% 0, 71% 0, 100% 29%, 100% 71%, 71% 100%, 29% 100%, 0 71%, 0 29%); vertical-align: -.05em; }
 .xmap a:hover { background: var(--paper); color: var(--ink); }
 .xmap a[aria-current] { background: var(--paper); color: var(--ink); }
 @media (max-width: 960px) {
@@ -1192,6 +1193,7 @@ main { overflow-x: clip; }
       <li><a href="zal-2-vokrug.html" aria-current="page">Зал II · Вокруг</a></li>
       <li><a href="zal-3-vremya.html">Зал III · Время</a></li>
       <li><a href="zal-3-vremya.html#digital">Серия знаков Юрия Мамчура</a></li>
+      <li><a href="zal-4-glubina.html">Зал IV · Глубина</a></li>
       <li><a href="bukhei.html">Спецпроект БУ ХЕЕВЫХ</a></li>
       <li><a href="./#authors">Авторы</a></li>
       <li><a href="./#curator">От куратора</a></li>
@@ -1327,6 +1329,7 @@ main { overflow-x: clip; }
         <li><a href="zal-1-vnutri.html"><i aria-hidden="true">●</i>Зал I · Внутри</a></li>
         <li><a href="zal-2-vokrug.html" aria-current="page"><i aria-hidden="true">▲</i>Зал II · Вокруг</a></li>
         <li><a href="zal-3-vremya.html"><i aria-hidden="true">■</i>Зал III · Время</a></li>
+        <li><a href="zal-4-glubina.html"><i class="xmap__oct" aria-hidden="true"></i>Зал IV · Глубина</a></li>
         <li><a href="bukhei.html"><i aria-hidden="true">◆</i>Бухейпроект</a></li>
         <li><a href="./#authors">Авторы</a></li>
         <li><a href="./#curator">От куратора</a></li>
