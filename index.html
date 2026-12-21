@@ -629,11 +629,12 @@
    "@type": "Person",
    "@id": "https://nazarovbruni.github.io/znaki/#artist-20",
    "name": "Олеся Федотова",
-   "description": "Олеся Федотова — живописец. Пишет в основном маслом на холсте, часто работает с натуры и на пленэре.",
+   "description": "Олеся Федотова — художница из Москвы. С детства занимается живописью, рисунком и декоративно-прикладным искусством. Значительная часть работ создаётся с натуры: художница много путешествует по России и другим странам, работает на пленэрах. «В центре моей живописи — непосредственное наблюдение природы и работа с натурой. Пленэр для меня становится способом сохранить не только видимое пространство, но и состояние места: свет, воздух, цвет и ощущение конкретного момента».",
    "memberOf": {
     "@id": "https://nazarovbruni.github.io/znaki/#msh"
    },
    "jobTitle": "Художник",
+   "image": "https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg",
    "sameAs": [
     "https://galleryglubina.ru"
    ]
@@ -2639,7 +2640,7 @@ main { overflow-x: clip; }
   <li class="person reveal" style="--d:120ms">
     <button type="button" data-person="19" aria-label="Об авторе: Олеся Федотова">
       <div class="portrait">
-        <span class="portrait__empty">Место для фото</span>
+        <picture><source type="image/webp" srcset="img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg" alt="Олеся Федотова, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Олеся Федотова</span>
       </div>
@@ -3029,9 +3030,14 @@ const PEOPLE = [
            ['Образование', 'Курский педагогический институт, специальность «преподаватель ИЗО»; Высшая школа «Среда обучения», факультет современного искусства'],
            ['Союз', 'член Творческого союза художников России'],
            ['Сообщество', 'резидентка сообщества «22» и арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>']] },
-  { n: 'Олеся Федотова', ini: 'ОФ', glubina: true,
-    lead: 'Олеся Федотова — живописец. Пишет в основном маслом на холсте, часто работает с натуры и на пленэре.',
-    rows: [['Сообщество', 'резидент арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>']] },
+  { n: 'Олеся Федотова', ini: 'ОФ', glubina: true, photo: 'img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg',
+    lead: 'Олеся Федотова — художница из Москвы. С детства занимается живописью, рисунком и декоративно-прикладным искусством. Значительная часть работ создаётся с натуры: художница много путешествует по России и другим странам, работает на пленэрах. «В центре моей живописи — непосредственное наблюдение природы и работа с натурой. Пленэр для меня становится способом сохранить не только видимое пространство, но и состояние места: свет, воздух, цвет и ощущение конкретного момента».',
+    rows: [['Родилась', '1972'],
+           ['Город', 'Москва'],
+           ['Образование', 'Мастерская Станислава Брусилова «Школа классического пейзажа»; факультет живописи МГАХИ им. В. И. Сурикова (учится)'],
+           ['Союз', 'член Творческого союза художников декоративно-прикладного искусства России'],
+           ['Техника', 'живопись маслом на холсте, рисунок, декоративно-прикладное искусство; пейзаж и цветочные композиции'],
+           ['Сообщество', 'резидент арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>']] },
 ];
 
 const no = (i) => '№ ' + String(i + 1).padStart(2, '0');
