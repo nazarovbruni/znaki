@@ -282,6 +282,15 @@ for h in HALLS:
     hp = hp.replace('<!--HALLTOP-->', snip['TOP%d' % n], 1).replace('<!--HALLNEXT-->', snip['NEXT%d' % n], 1)
     hp = re.sub(r'<li class="card[^"]*" id="znak-(\d+)".*?</li>\n?',
                 lambda m: m.group(0) if hall_of.get(int(m.group(1))) == n and 'card--series' not in m.group(0)[:80] else '', hp, flags=re.S)
+    # карточка «Место для вашего знака» — только в конце сетки зала и только если она закрывает ряд
+    jm = re.search(r'<li class="card card--join[^"]*">.*?</li>\n?', hp, flags=re.S)
+    if jm:
+        join = jm.group(0)
+        hp = hp.replace(join, '', 1)
+        if len(hall_works(n)) % 3 == 2:
+            ws = hp.index('<ul class="grid" id="works">')
+            we = hp.index('</ul>', ws)
+            hp = hp[:we] + join + hp[we:]
     hp = hp.replace('<section class="gallery" id="gallery"', '<section class="gallery" id="znaki-zala"', 1)
     hp = top_menu(hp)
     hp = hp.replace('<main id="top">', f'<main id="top" data-hall="{n}">', 1)
