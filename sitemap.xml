@@ -2,12 +2,12 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://nazarovbruni.github.io/znaki/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Измаил Бадоев, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Дёмина, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, художник, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/demina-svetlana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Дёмина, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yulia-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Виктор Куплевацкий, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Анна Смоляницкая, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Камиль Зайнетдинов, художник, Московский союз художников</image:title></image:image>
@@ -18,33 +18,33 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Людмила Васильева-Линецкая, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Константин Гераймович, художник, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>БУ ХЕЕВЫ, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Смирнова, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Кристина Воробьёва, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Яценко, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Настасья Гри, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Чужакина, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Лиана Фролова, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Смирнова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vorobyova-kristina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Кристина Воробьёва, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/yatsenko-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Яценко, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/grigoreva-anastasiya-nastasya-gri-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Настасья Гри, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/chuzhakina-elena-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Чужакина, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Лиана Фролова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-1-vnutri.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Всё хорошо. Ангел в пустоте», Юлия Назар, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Всё хорошо. Ангел в пустоте», Юлия Назар, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kuplevatskiy-viktor-insight-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Insight», Виктор Куплевацкий, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov-card.jpg</image:loc><image:title>Знак «Самопознание. Путь в небо», Анна Смоляницкая, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smolyanitskaya-anna-samopoznanie-put-v-nebo-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Самопознание. Путь в небо», Анна Смоляницкая, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/ermolov-pavel-reka-zhizni-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Река жизни», Павел Ермолов, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kagarov-erken-paradoks-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Парадокс», Эркен Кагаров, Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kagarov-erken-bakh-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Бах», Эркен Кагаров, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-moskovskiy-soyuz-khudozhnikov-card.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-galereya-glubina-moskovskiy-soyuz-khudozhnikov-card.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-2-vokrug.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/badoev-izmail-glush-nemaya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Глушь немая», Измаил Бадоев, Московский союз художников</image:title></image:image>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-3-vremya.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kuplevatskiy-viktor-31-dekabrya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «31 декабря», Виктор Куплевацкий, Московский союз художников</image:title></image:image>
@@ -86,24 +86,24 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/zal-4-glubina.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина», Светлана Смирнова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/vorobyova-kristina-sverkhnulya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сверхнуля», Кристина Воробьёва, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/yatsenko-olesya-navigator-vnimaniya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Навигатор внимания», Олеся Яценко, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-razryv-koda-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Разрыв кода», Настасья Гри, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-oshibka-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Ошибка», Настасья Гри, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-sboy-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сбой», Настасья Гри, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/chuzhakina-elena-vo-imya-lyubvi-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Во имя любви», Елена Чужакина, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-novyy-vitok-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Новый виток», Лиана Фролова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-smeshchenie-fokusa-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Смещение фокуса», Лиана Фролова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-opora-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Опора», Лиана Фролова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина», Светлана Смирнова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/vorobyova-kristina-sverkhnulya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сверхнуля», Кристина Воробьёва, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/yatsenko-olesya-navigator-vnimaniya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Навигатор внимания», Олеся Яценко, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-razryv-koda-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Разрыв кода», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-oshibka-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Ошибка», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-sboy-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сбой», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/chuzhakina-elena-vo-imya-lyubvi-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Во имя любви», Елена Чужакина, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-novyy-vitok-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Новый виток», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-smeshchenie-fokusa-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Смещение фокуса», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-opora-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Опора», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-badoev-izmail.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Измаил Бадоев, художник, Московский союз художников</image:title></image:image>
@@ -111,24 +111,24 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/badoev-izmail-ptitsa-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Птица», Измаил Бадоев, Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-demina-svetlana.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-demina-svetlana-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Дёмина, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/demina-svetlana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Дёмина, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/demina-svetlana-edinstvo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Единство», Светлана Дёмина, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-nazar-yulia.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-nazar-yulia-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Всё хорошо. Ангел в пустоте», Юлия Назар, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yulia-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/nazar-yulia-vsyo-khorosho-angel-v-pustote-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Всё хорошо. Ангел в пустоте», Юлия Назар, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-kuplevatskiy-viktor.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Виктор Куплевацкий, художник, Московский союз художников</image:title></image:image>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-smolyanitskaya-anna.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Анна Смоляницкая, художник, Московский союз художников</image:title></image:image>
@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-zaynetdinov-kamil.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Камиль Зайнетдинов, художник, Московский союз художников</image:title></image:image>
@@ -155,7 +155,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-kagarov-erken.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kagarov-erken-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Эркен Кагаров, художник, Московский союз художников</image:title></image:image>
@@ -165,14 +165,14 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-mamchur-yuriy.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/mamchur-yuriy-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юрий Мамчур, художник, Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-ostrovskiy-ivan.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/ostrovskiy-ivan-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Иван Островский, художник, Московский союз художников</image:title></image:image>
@@ -181,7 +181,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-ermolov-pavel.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/ermolov-pavel-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Павел Ермолов, художник, Московский союз художников</image:title></image:image>
@@ -189,7 +189,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-vasileva-linetskaya-lyudmila-mabri.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Людмила Васильева-Линецкая, художник, Московский союз художников</image:title></image:image>
@@ -198,7 +198,7 @@
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-geraymovich-konstantin.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Константин Гераймович, художник, Московский союз художников</image:title></image:image>
@@ -206,68 +206,68 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/geraymovich-konstantin-kontakt-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Контакт», Константин Гераймович, Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-smirnova-svetlana.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-smirnova-svetlana-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Смирнова, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина», Светлана Смирнова, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/smirnova-svetlana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Светлана Смирнова, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/smirnova-svetlana-tishina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина», Светлана Смирнова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-vorobyova-kristina.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-vorobyova-kristina-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Кристина Воробьёва, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/vorobyova-kristina-sverkhnulya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сверхнуля», Кристина Воробьёва, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/vorobyova-kristina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Кристина Воробьёва, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/vorobyova-kristina-sverkhnulya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сверхнуля», Кристина Воробьёва, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-yatsenko-olesya.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-yatsenko-olesya-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Яценко, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/yatsenko-olesya-navigator-vnimaniya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Навигатор внимания», Олеся Яценко, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/yatsenko-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Яценко, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/yatsenko-olesya-navigator-vnimaniya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Навигатор внимания», Олеся Яценко, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-grigoreva-anastasiya-nastasya-gri.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-grigoreva-anastasiya-nastasya-gri-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Настасья Гри, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-razryv-koda-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Разрыв кода», Настасья Гри, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-oshibka-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Ошибка», Настасья Гри, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-sboy-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сбой», Настасья Гри, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/grigoreva-anastasiya-nastasya-gri-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Настасья Гри, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-razryv-koda-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Разрыв кода», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-oshibka-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Ошибка», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/grigoreva-anastasiya-nastasya-gri-sboy-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Сбой», Настасья Гри, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-chuzhakina-elena.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-chuzhakina-elena-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Чужакина, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/chuzhakina-elena-vo-imya-lyubvi-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Во имя любви», Елена Чужакина, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/chuzhakina-elena-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Чужакина, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/chuzhakina-elena-vo-imya-lyubvi-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Во имя любви», Елена Чужакина, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-frolova-liana.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-frolova-liana-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Лиана Фролова, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-novyy-vitok-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Новый виток», Лиана Фролова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-smeshchenie-fokusa-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Смещение фокуса», Лиана Фролова, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-opora-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Опора», Лиана Фролова, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Лиана Фролова, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-novyy-vitok-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Новый виток», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-smeshchenie-fokusa-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Смещение фокуса», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-opora-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Опора», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
-    <loc>https://nazarovbruni.github.io/znaki/avtor-fedotova-olesya.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-fedotova-olesya-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, Московский союз художников</image:title></image:image>
-    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/bukhei.html</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/bukheevy-bulkin-mikheeva-vybor-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Выбор», БУ ХЕЕВЫ (Сергей Булкин, Евгения Михеева), Московский союз художников</image:title></image:image>

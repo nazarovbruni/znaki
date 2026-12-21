@@ -359,6 +359,9 @@ for i, p in enumerate(P):
     if links:
         d['sameAs'] = links
     persons.append(d)
+for d, p in zip(persons, [x for x in P if not x.get('empty')]):
+    if p.get('glubina'):
+        d['memberOf'] = (d['memberOf'] if isinstance(d['memberOf'], list) else [d['memberOf']]) + [{'@id': URL + '#glubina'}]
 pid = {p['name']: p['@id'] for p in persons}
 # куратор: связать с личным сайтом и с «Глубиной»
 for d in persons:
@@ -540,7 +543,7 @@ for i, p in enumerate(P):
         f'<span class="crumbs__path"><a href="./">ЗНАКИ</a><i aria-hidden="true">/</i><a href="./#authors">Авторы</a><i aria-hidden="true">/</i><span aria-current="page">{p["n"]}</span></span>'
         f'</div></nav>\n'
         f'<header class="arthead"><div class="wrap">'
-        f'<div class="arthead__photo"><div class="portrait"><img src="{p["photo"]}" alt="{p["n"]}, художник, Московский союз художников"></div>{tag}</div>'
+        f'<div class="arthead__photo"><div class="portrait"><img src="{p["photo"]}" alt="{p["n"]}, художник{", арт-сообщество «Глубина»" if p.get("glubina") else ", Московский союз художников"}"></div>{tag}</div>'
         f'<div class="arthead__text"><p class="arthead__k">Автор выставки «ЗНАКИ» · {n_signs} {plural(n_signs, "знак", "знака", "знаков")}</p>'
         f'<h1>{p["n"]}</h1>' + (f'<p class="arthead__full">{full}</p>' if full else '') +
         (f'<ul class="achips" aria-label="Залы с работами автора">{chips}</ul>' if chips else '') +
@@ -561,8 +564,9 @@ for i, p in enumerate(P):
     titles = ', '.join('«%s»' % w['t'] for j, w in mine if not w.get('series'))
     if p['n'] == SER_A:
         titles = 'серия «Знаки цифрового антропогенеза»' + (', ' + titles if titles else '')
-    a_title = f'{p["n"]} — художник выставки «ЗНАКИ» · Секция плаката МСХ'
-    a_desc = (strip_tags(p['lead']).split('. ')[0].rstrip('.') + '. На виртуальной выставке «ЗНАКИ» Секции плаката Московского союза художников: ' + titles + '.')
+    a_title = (f'{p["n"]} — художник арт-сообщества «Глубина» · выставка «ЗНАКИ», Секция плаката МСХ' if p.get('glubina')
+               else f'{p["n"]} — художник выставки «ЗНАКИ» · Секция плаката МСХ')
+    a_desc = (strip_tags(p['lead']).split('. ')[0].rstrip('.') + '. ' + ('Резидент галереи и арт-сообщества «Глубина». ' if p.get('glubina') else '') + 'На виртуальной выставке «ЗНАКИ» Секции плаката Московского союза художников: ' + titles + '.')
     img = URL + p['photo']
     ap = set_head(ap, a_title, a_desc, au, img)
     ap = ap.replace('<meta property="og:image:alt" content="БУ ХЕЕВЫ — Евгения Михеева и Сергей Булкин в объёмных плакатах «Выбор»">',
@@ -582,8 +586,9 @@ for i, p in enumerate(P):
     lda = json.dumps({'@context': 'https://schema.org', '@graph': ag}, ensure_ascii=False, indent=1)
     ap = ap.replace('<!--JSONLD-->', '<script type="application/ld+json">\n' + lda + '\n</script>', 1)
     open(os.path.join(OUT, slug), 'w', encoding='utf-8').write(ap)
-    a_imgs = itag(p['photo'], f'{p["n"]}, художник, Московский союз художников') + ''.join(
-        itag(w['img'], f'Знак «{w["t"]}», {p["n"]}, Московский союз художников') for j, w in mine if w.get('img') and not w.get('series'))
+    org = 'галерея и арт-сообщество «Глубина», Московский союз художников' if p.get('glubina') else 'Московский союз художников'
+    a_imgs = itag(p['photo'], f'{p["n"]}, художник, {org}') + ''.join(
+        itag(w['img'], f'Знак «{w["t"]}», {p["n"]}, {org}') for j, w in mine if w.get('img') and not w.get('series'))
     artist_urls.append((slug, a_imgs, p['n']))
 
 # sitemap с картинками
@@ -615,18 +620,19 @@ imgs += ''.join(
     f'\n    <image:image><image:loc>{URL}{p["photo"]}</image:loc><image:title>{p["n"]}, художник, Московский союз художников</image:title></image:image>'
     for p in P if p.get('photo'))
 # картинки работ — в адресах залов, на главной остаются фото авторов
+GL = {p['n'] for p in P if p.get('glubina')}
 hall_imgs = {h['n']: '' for h in HALLS}
 for w in W:
     if w.get('series') or not w.get('img'):
         continue
-    t = f'Знак «{w["t"]}», {w["a"]}, Московский союз художников'
+    t = f'Знак «{w["t"]}», {w["a"]}, ' + ('галерея и арт-сообщество «Глубина», Московский союз художников' if w['a'] in GL else 'Московский союз художников')
     hall_imgs[w['hall']] += (itag(w['card'], t) if w.get('card') else '') + itag(w['img'], t)
 hall_imgs[3] += ''.join(itag(u, t) for x in SER for u, t in (
     (SIGN(x), f'Знак «{x["t"]}», {SER_A}, Московский союз художников'),
     (SCENE(x), f'Знак «{x["t"]}» в среде, {SER_A}, Московский союз художников')))
 hall_imgs[3] += ''.join(itag(u, f'Знаки цифрового антропогенеза, {SER_A}, Московский союз художников')
     for u in (COVER, BOX, 'img/works/mamchur-yuriy-znaki-tsifrovogo-antropogeneza-seriya-moskovskiy-soyuz-khudozhnikov.jpg'))
-imgs = ''.join(itag(p['photo'], f'{p["n"]}, художник, Московский союз художников') for p in P if p.get('photo'))
+imgs = ''.join(itag(p['photo'], f'{p["n"]}, художник, ' + ('арт-сообщество «Глубина», Московский союз художников' if p.get('glubina') else 'Московский союз художников')) for p in P if p.get('photo'))
 imgs += itag('img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg', 'Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников')
 hall_urls = ''.join(
     f'  <url>\n    <loc>{URL}{h["slug"]}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>{hall_imgs[h["n"]]}\n  </url>\n'
