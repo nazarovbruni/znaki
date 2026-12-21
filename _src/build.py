@@ -495,6 +495,97 @@ for h in HALLS:
     hp = hp.replace('<!--JSONLD-->', '<script type="application/ld+json">\n' + ldh + '\n</script>', 1)
     open(os.path.join(OUT, h['slug']), 'w', encoding='utf-8').write(hp)
 
+# страницы художников
+def itag(u, t):
+    return f'\n    <image:image><image:loc>{URL}{u}</image:loc><image:title>{t}</image:title></image:image>'
+MANIFEST = re.search(r'<div class="manifest__body">(.*?)</div>', page, re.S).group(1)
+CLAIM = re.search(r'<h2 class="manifest__claim"[^>]*>(.*?)</h2>', page, re.S).group(1)
+def person_slug(p):
+    return 'avtor-' + p['photo'].split('/')[-1].replace('-moskovskiy-soyuz-khudozhnikov.jpg', '') + '.html'
+def lead_html(p):
+    m = re.match(r'^([^—]+?)\s+—\s+(.*)$', p['lead'], re.S)
+    if not m:
+        return '', p['lead']
+    rest = m.group(2)[0].upper() + m.group(2)[1:]
+    full = m.group(1).strip()
+    return (full if full != p['n'] else ''), rest
+def card_of(i):
+    m = re.search(r'<li class="card[^"]*" id="znak-%02d".*?</li>' % (i + 1), hall_base, re.S)
+    return m.group(0) if m else ''
+ART_BASE = cut(hall_base, 'DIGITAL')
+ART_BASE = re.sub(r'  <section class="gallery" id="gallery".*?</section>\n', '', ART_BASE, count=1, flags=re.S)
+ABOUT = (f'<section class="manifest aabout" aria-labelledby="ab-h"><div class="wrap">'
+         f'<div><p class="aabout__k">О выставке «ЗНАКИ»</p><h2 class="manifest__claim" id="ab-h">{CLAIM}</h2></div>'
+         f'<div class="manifest__body">{MANIFEST}<div class="aabout__go">'
+         f'<a class="aabout__btn" href="./#gallery"><b aria-hidden="true">→</b>Маршрут выставки</a>'
+         f'<a href="./#authors">Все авторы</a><a href="./#curator">От куратора</a></div></div>'
+         f'</div></section>\n<section class="hnext" aria-label="Залы выставки"><div class="wrap">{all_halls(None)}</div></section>')
+artist_urls = []
+for i, p in enumerate(P):
+    if p.get('empty') or p.get('group') or not p.get('photo'):
+        continue
+    slug = person_slug(p); au = URL + slug
+    mine = [(j, w) for j, w in enumerate(W) if w['a'] == p['n'] and not w.get('empty')]
+    n_signs = sum(1 for j, w in mine if not w.get('series')) + (len(SER) if p['n'] == SER_A else 0)
+    halls_in = sorted({w['hall'] for j, w in mine if w.get('hall')})
+    chips = ''.join(f'<li><a href="{HALLS[h - 1]["slug"]}">{shape_svg(HALLS[h - 1]["shape"], HALLS[h - 1]["roman"], "achip__shape")}'
+                    f'<span><em>Зал {HALLS[h - 1]["roman"]}</em>{HALLS[h - 1]["title"]}</span></a></li>' for h in halls_in)
+    full, rest = lead_html(p)
+    rows = ''.join(f'<div><dt>{k}</dt><dd>{v}</dd></div>' for k, v in p['rows'])
+    tag = '<a class="arthead__tag" href="zal-4-glubina.html">Арт-сообщество «Глубина»</a>' if p.get('glubina') else ''
+    cards = ''.join(card_of(j) for j, w in mine)
+    head_html = (
+        f'<nav class="crumbs" aria-label="Навигация по сайту"><div class="wrap">'
+        f'<a class="crumbs__back" href="./#authors"><b aria-hidden="true">←</b>Все авторы</a>'
+        f'<span class="crumbs__path"><a href="./">ЗНАКИ</a><i aria-hidden="true">/</i><a href="./#authors">Авторы</a><i aria-hidden="true">/</i><span aria-current="page">{p["n"]}</span></span>'
+        f'</div></nav>\n'
+        f'<header class="arthead"><div class="wrap">'
+        f'<div class="arthead__photo"><div class="portrait"><img src="{p["photo"]}" alt="{p["n"]}, художник, Московский союз художников"></div>{tag}</div>'
+        f'<div class="arthead__text"><p class="arthead__k">Автор выставки «ЗНАКИ» · {n_signs} {plural(n_signs, "знак", "знака", "знаков")}</p>'
+        f'<h1>{p["n"]}</h1>' + (f'<p class="arthead__full">{full}</p>' if full else '') +
+        (f'<ul class="achips" aria-label="Залы с работами автора">{chips}</ul>' if chips else '') +
+        f'<p class="arthead__lead">{rest}</p><dl class="arthead__dl">{rows}</dl></div>'
+        f'</div></header>\n'
+        f'<section class="gallery aworks" id="znaki-avtora" aria-labelledby="aw-h"><div class="wrap">'
+        f'<div class="sec-head"><h2 id="aw-h">Знаки автора</h2><p>Нажмите на знак — откроется его история: что он обозначает и зачем понадобился.</p></div>'
+        f'<ul class="grid" id="works">{cards}</ul></div></section>')
+    head_html = re.sub(r'<img src="(img/(?:works|artists)/[^"]+\.jpg)"[^>]*>', to_picture, head_html, count=1)
+    head_html = re.sub(r'<img src="(img/[^"]+)"[^>]*>', add_size, head_html)
+    head_html = head_html.replace(' loading="lazy"', ' fetchpriority="high"', 1)
+    ap = ART_BASE.replace('<!--HALLTOP-->', head_html, 1).replace('<!--HALLNEXT-->', ABOUT, 1)
+    ap = top_menu(ap)
+    ap = ap.replace('<main id="top">', '<main id="top" data-hall="-1">', 1)
+    ap = re.sub(r'<a class="cta" id="cta" href="[^"]*">.*?</a>',
+        '<a class="cta" href="./#authors"><b aria-hidden="true">←</b><span><span class="cta__long">Все авторы</span><span class="cta__short">Авторы</span></span></a>', ap, count=1, flags=re.S)
+    ap = localize(unmark(add_section(ap)))
+    titles = ', '.join('«%s»' % w['t'] for j, w in mine if not w.get('series'))
+    if p['n'] == SER_A:
+        titles = 'серия «Знаки цифрового антропогенеза»' + (', ' + titles if titles else '')
+    a_title = f'{p["n"]} — художник выставки «ЗНАКИ» · Секция плаката МСХ'
+    a_desc = (strip_tags(p['lead']).split('. ')[0].rstrip('.') + '. На виртуальной выставке «ЗНАКИ» Секции плаката Московского союза художников: ' + titles + '.')
+    img = URL + p['photo']
+    ap = set_head(ap, a_title, a_desc, au, img)
+    ap = ap.replace('<meta property="og:image:alt" content="БУ ХЕЕВЫ — Евгения Михеева и Сергей Булкин в объёмных плакатах «Выбор»">',
+                    f'<meta property="og:image:alt" content="{p["n"]}, художник выставки «ЗНАКИ»">')
+    pnode = dict(next(x for x in persons if x['name'] == p['n']))
+    pnode['url'] = au
+    my_art = [x for x in artworks if isinstance(x.get('creator'), dict) and x['creator'].get('@id') == pnode['@id'] and '#bukhei' not in x['@id']]
+    ag = [
+        {'@type': 'ProfilePage', '@id': au + '#page', 'url': au, 'name': a_title, 'description': a_desc, 'inLanguage': 'ru',
+         'isPartOf': {'@type': 'WebSite', '@id': URL + '#site', 'url': URL, 'name': 'ЗНАКИ'},
+         'primaryImageOfPage': img, 'mainEntity': {'@id': pnode['@id']}, 'breadcrumb': {'@id': au + '#crumbs'}},
+        {'@type': 'BreadcrumbList', '@id': au + '#crumbs', 'itemListElement': [
+            {'@type': 'ListItem', 'position': 1, 'name': 'ЗНАКИ', 'item': URL},
+            {'@type': 'ListItem', 'position': 2, 'name': 'Авторы', 'item': URL + '#authors'},
+            {'@type': 'ListItem', 'position': 3, 'name': p['n'], 'item': au}]},
+        section, pnode, *my_art]
+    lda = json.dumps({'@context': 'https://schema.org', '@graph': ag}, ensure_ascii=False, indent=1)
+    ap = ap.replace('<!--JSONLD-->', '<script type="application/ld+json">\n' + lda + '\n</script>', 1)
+    open(os.path.join(OUT, slug), 'w', encoding='utf-8').write(ap)
+    a_imgs = itag(p['photo'], f'{p["n"]}, художник, Московский союз художников') + ''.join(
+        itag(w['img'], f'Знак «{w["t"]}», {p["n"]}, Московский союз художников') for j, w in mine if w.get('img') and not w.get('series'))
+    artist_urls.append((slug, a_imgs, p['n']))
+
 # sitemap с картинками
 today = datetime.date.today().isoformat()
 imgs = ''.join(
@@ -524,8 +615,6 @@ imgs += ''.join(
     f'\n    <image:image><image:loc>{URL}{p["photo"]}</image:loc><image:title>{p["n"]}, художник, Московский союз художников</image:title></image:image>'
     for p in P if p.get('photo'))
 # картинки работ — в адресах залов, на главной остаются фото авторов
-def itag(u, t):
-    return f'\n    <image:image><image:loc>{URL}{u}</image:loc><image:title>{t}</image:title></image:image>'
 hall_imgs = {h['n']: '' for h in HALLS}
 for w in W:
     if w.get('series') or not w.get('img'):
@@ -547,7 +636,7 @@ open(os.path.join(OUT, 'sitemap.xml'), 'w', encoding='utf-8').write(
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
     'xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">\n'
     f'  <url>\n    <loc>{URL}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>{imgs}\n  </url>\n'
-    + hall_urls +
+    + hall_urls + ''.join(f'  <url>\n    <loc>{URL}{sl}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>{im}\n  </url>\n' for sl, im, _n in artist_urls) +
     f'  <url>\n    <loc>{BU_URL}</loc>\n    <lastmod>{today}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>{bu_imgs}\n  </url>\n'
     '</urlset>\n')
 
@@ -607,7 +696,7 @@ lines += ['', '## Художники', '']
 for p in P:
     if p.get('empty'):
         continue
-    lines.append(f'- {p["n"]}. ' + strip_tags(p['lead']) + ' ' +
+    lines.append(f'- {p["n"]}' + (f' ({URL}{person_slug(p)})' if p.get('photo') and not p.get('group') else '') + '. ' + strip_tags(p['lead']) + ' ' +
                  '; '.join(f'{k}: {strip_tags(v)}' for k, v in p['rows']))
 sec = re.search(r'<div class="section-msh__body">(.*?)<div class="links">', page, re.S).group(1)
 lines += ['', '## Секция плаката МСХ', '',

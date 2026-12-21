@@ -2077,6 +2077,43 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .crumbs__path { font-family: var(--ui); font-size: 15px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 8px; }
 .crumbs__path a { color: inherit; }
 .crumbs__path [aria-current] { color: var(--ink); font-weight: 600; }
+/* страница автора */
+.person .person__link { display: block; width: 100%; color: inherit; text-decoration: none; }
+.person .person__link:focus-visible { outline: 3px solid var(--signal); outline-offset: 6px; }
+.person .person__link:hover .portrait__name { background: var(--signal); }
+.person .person__link:hover .portrait { box-shadow: 0 8px 0 var(--ink); }
+.arthead { padding: 40px 0 72px; border-top: 2px solid var(--ink); }
+.arthead .wrap { display: grid; grid-template-columns: minmax(240px, 400px) minmax(0, 1fr); gap: 40px 72px; align-items: start; }
+.arthead__photo { position: sticky; top: 120px; }
+.arthead__photo .portrait { box-shadow: 14px 14px 0 var(--ink); background: var(--plate); }
+.arthead__photo .portrait img, .arthead__photo .portrait picture { width: 100%; height: 100%; object-fit: cover; display: block; }
+.arthead__tag { display: inline-block; margin-top: 34px; padding: 7px 16px; border-radius: 999px; background: #0f3d6e; color: #fff; font-family: var(--ui); font-weight: 600; font-size: 15px; letter-spacing: .03em; text-decoration: none; }
+.arthead__tag:hover { box-shadow: 0 5px 0 var(--signal); }
+.arthead__k { margin: 0 0 14px; font-family: var(--ui); font-weight: 600; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
+.arthead h1 { font-family: var(--display); font-weight: 900; font-size: clamp(30px, 4.4vw, 72px); line-height: 1.02; margin: 0 0 14px; }
+.arthead__full { margin: 0 0 14px; font-family: var(--ui); font-size: 17px; color: var(--muted); }
+.achips { list-style: none; margin: 18px 0 30px; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.achips a { display: inline-flex; align-items: center; gap: 12px; padding: 6px 18px 6px 6px; border: 2px solid var(--ink); border-radius: 999px; text-decoration: none; color: var(--ink); font-family: var(--display); font-weight: 700; font-size: 17px; background: var(--paper); }
+.achips a:hover { box-shadow: 0 5px 0 var(--signal); border-color: var(--signal); }
+.achip__shape { width: 40px; height: 40px; flex: none; }
+.achips em { display: block; font-style: normal; font-family: var(--ui); font-weight: 600; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--signal); }
+.arthead__lead { margin: 0 0 30px; font-size: clamp(19px, 1.9vw, 24px); line-height: 1.55; font-style: italic; max-width: 62ch; }
+.arthead__dl { margin: 0; display: grid; gap: 18px; max-width: 70ch; }
+.arthead__dl dt { font-family: var(--ui); font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: .12em; border-top: 2px solid var(--ink); padding-top: 10px; }
+.arthead__dl dd { margin: 6px 0 0; font-size: 19px; line-height: 1.55; }
+.aworks .sec-head h2 { font-size: clamp(34px, 5vw, 64px); }
+.aabout { border-top: 2px solid var(--ink); }
+.aabout__k { margin: 0 0 18px; font-family: var(--ui); font-weight: 600; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
+.aabout__go { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 30px; font-family: var(--ui); font-weight: 600; font-size: 17px; }
+.aabout__btn { display: inline-flex; align-items: center; gap: 12px; padding: 6px 20px 6px 6px; border: 2px solid var(--ink); border-radius: 999px; text-decoration: none; color: var(--ink); }
+.aabout__btn b { width: 36px; height: 36px; border-radius: 50%; background: var(--signal); color: #fff; display: grid; place-items: center; }
+.aabout__btn:hover { box-shadow: 0 5px 0 var(--ink); }
+@media (max-width: 1024px) {
+  .arthead .wrap { grid-template-columns: 1fr; }
+  .arthead__photo { position: static; max-width: 340px; }
+  .arthead__photo .portrait { box-shadow: 10px 10px 0 var(--ink); }
+  .arthead h1 { font-size: clamp(28px, 8.4vw, 52px); }
+}
 .bunext { border-top: 2px solid var(--ink); padding-block: 96px; }
 .bunext__eyebrow { margin: 0 0 12px; font-family: var(--ui); font-weight: 600; font-size: 15px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
 .bunext__title { font-size: clamp(32px, 6vw, 84px); line-height: 1.05; margin: 0 0 28px; }
@@ -2467,184 +2504,184 @@ main { overflow-x: clip; }
       </div>
       <ul class="people" id="people">
 <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="0" aria-label="Об авторе: Измаил Бадоев">
+    <a class="person__link" href="avtor-badoev-izmail.html" aria-label="Страница автора: Измаил Бадоев">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/badoev-izmail-moskovskiy-soyuz-khudozhnikov.jpg" alt="Измаил Бадоев, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Измаил Бадоев</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="1" aria-label="Об авторе: Светлана Дёмина">
+    <a class="person__link" href="avtor-demina-svetlana.html" aria-label="Страница автора: Светлана Дёмина">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.webp 883w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/demina-svetlana-moskovskiy-soyuz-khudozhnikov.jpg" alt="Светлана Дёмина, художник, Московский союз художников" loading="lazy" width="883" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Светлана Дёмина</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="2" aria-label="Об авторе: Юлия Назар">
+    <a class="person__link" href="avtor-nazar-yulia.html" aria-label="Страница автора: Юлия Назар">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/nazar-yulia-moskovskiy-soyuz-khudozhnikov.jpg" alt="Юлия Назар, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Юлия Назар</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="3" aria-label="Об авторе: Виктор Куплевацкий">
+    <a class="person__link" href="avtor-kuplevatskiy-viktor.html" aria-label="Страница автора: Виктор Куплевацкий">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/kuplevatskiy-viktor-moskovskiy-soyuz-khudozhnikov.jpg" alt="Виктор Куплевацкий, художник, Московский союз художников" loading="lazy" width="900" height="1199"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Виктор Куплевацкий</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="4" aria-label="Об авторе: Анна Смоляницкая">
+    <a class="person__link" href="avtor-smolyanitskaya-anna.html" aria-label="Страница автора: Анна Смоляницкая">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/smolyanitskaya-anna-moskovskiy-soyuz-khudozhnikov.jpg" alt="Анна Смоляницкая, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Анна Смоляницкая</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="5" aria-label="Об авторе: Камиль Зайнетдинов">
+    <a class="person__link" href="avtor-zaynetdinov-kamil.html" aria-label="Страница автора: Камиль Зайнетдинов">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/zaynetdinov-kamil-moskovskiy-soyuz-khudozhnikov.jpg" alt="Камиль Зайнетдинов, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Камиль Зайнетдинов</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="6" aria-label="Об авторе: Эркен Кагаров">
+    <a class="person__link" href="avtor-kagarov-erken.html" aria-label="Страница автора: Эркен Кагаров">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/kagarov-erken-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/kagarov-erken-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/kagarov-erken-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/kagarov-erken-moskovskiy-soyuz-khudozhnikov.jpg" alt="Эркен Кагаров, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Эркен Кагаров</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="7" aria-label="Об авторе: Юрий Мамчур">
+    <a class="person__link" href="avtor-mamchur-yuriy.html" aria-label="Страница автора: Юрий Мамчур">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/mamchur-yuriy-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/mamchur-yuriy-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/mamchur-yuriy-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/mamchur-yuriy-moskovskiy-soyuz-khudozhnikov.jpg" alt="Юрий Мамчур, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Юрий Мамчур</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="8" aria-label="Об авторе: Иван Островский">
+    <a class="person__link" href="avtor-ostrovskiy-ivan.html" aria-label="Страница автора: Иван Островский">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/ostrovskiy-ivan-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/ostrovskiy-ivan-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/ostrovskiy-ivan-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/ostrovskiy-ivan-moskovskiy-soyuz-khudozhnikov.jpg" alt="Иван Островский, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Иван Островский</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="9" aria-label="Об авторе: Павел Ермолов">
+    <a class="person__link" href="avtor-ermolov-pavel.html" aria-label="Страница автора: Павел Ермолов">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/ermolov-pavel-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/ermolov-pavel-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/ermolov-pavel-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/ermolov-pavel-moskovskiy-soyuz-khudozhnikov.jpg" alt="Павел Ермолов, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Павел Ермолов</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="10" aria-label="Об авторе: Людмила Васильева-Линецкая">
+    <a class="person__link" href="avtor-vasileva-linetskaya-lyudmila-mabri.html" aria-label="Страница автора: Людмила Васильева-Линецкая">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/vasileva-linetskaya-lyudmila-mabri-moskovskiy-soyuz-khudozhnikov.jpg" alt="Людмила Васильева-Линецкая, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Людмила Васильева-Линецкая</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="11" aria-label="Об авторе: Константин Гераймович">
+    <a class="person__link" href="avtor-geraymovich-konstantin.html" aria-label="Страница автора: Константин Гераймович">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/geraymovich-konstantin-moskovskiy-soyuz-khudozhnikov.jpg" alt="Константин Гераймович, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">Константин Гераймович</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="12" aria-label="Об авторе: БУ ХЕЕВЫ">
+    <a class="person__link" href="bukhei.html" aria-label="Спецпроект: БУ ХЕЕВЫ">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov-800.webp 800w, img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov.webp 1200w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/bukheevy-bulkin-sergey-mikheeva-evgeniya-moskovskiy-soyuz-khudozhnikov.jpg" alt="БУ ХЕЕВЫ, художник, Московский союз художников" loading="lazy" width="1200" height="1537"></picture>
         <span class="portrait__more">Читать</span>
         <span class="portrait__name">БУ ХЕЕВЫ<small>Сергей Булкин и Евгения Михеева</small></span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="13" aria-label="Об авторе: Светлана Смирнова">
+    <a class="person__link" href="avtor-smirnova-svetlana.html" aria-label="Страница автора: Светлана Смирнова">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/smirnova-svetlana-moskovskiy-soyuz-khudozhnikov.jpg" alt="Светлана Смирнова, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Светлана Смирнова</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="14" aria-label="Об авторе: Кристина Воробьёва">
+    <a class="person__link" href="avtor-vorobyova-kristina.html" aria-label="Страница автора: Кристина Воробьёва">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/vorobyova-kristina-moskovskiy-soyuz-khudozhnikov.jpg" alt="Кристина Воробьёва, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Кристина Воробьёва</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="15" aria-label="Об авторе: Олеся Яценко">
+    <a class="person__link" href="avtor-yatsenko-olesya.html" aria-label="Страница автора: Олеся Яценко">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/yatsenko-olesya-moskovskiy-soyuz-khudozhnikov.jpg" alt="Олеся Яценко, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Олеся Яценко</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="16" aria-label="Об авторе: Настасья Гри">
+    <a class="person__link" href="avtor-grigoreva-anastasiya-nastasya-gri.html" aria-label="Страница автора: Настасья Гри">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/grigoreva-anastasiya-nastasya-gri-moskovskiy-soyuz-khudozhnikov.jpg" alt="Настасья Гри, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Настасья Гри</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:240ms">
-    <button type="button" data-person="17" aria-label="Об авторе: Елена Чужакина">
+    <a class="person__link" href="avtor-chuzhakina-elena.html" aria-label="Страница автора: Елена Чужакина">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/chuzhakina-elena-moskovskiy-soyuz-khudozhnikov.jpg" alt="Елена Чужакина, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Елена Чужакина</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:0ms">
-    <button type="button" data-person="18" aria-label="Об авторе: Лиана Фролова">
+    <a class="person__link" href="avtor-frolova-liana.html" aria-label="Страница автора: Лиана Фролова">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/frolova-liana-moskovskiy-soyuz-khudozhnikov.jpg" alt="Лиана Фролова, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Лиана Фролова</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person reveal" style="--d:120ms">
-    <button type="button" data-person="19" aria-label="Об авторе: Олеся Федотова">
+    <a class="person__link" href="avtor-fedotova-olesya.html" aria-label="Страница автора: Олеся Федотова">
       <div class="portrait">
         <picture><source type="image/webp" srcset="img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov-240.webp 240w, img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov-480.webp 480w, img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.webp 900w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 50vw, 380px"><img src="img/artists/fedotova-olesya-moskovskiy-soyuz-khudozhnikov.jpg" alt="Олеся Федотова, художник, Московский союз художников" loading="lazy" width="900" height="1200"></picture>
         <span class="portrait__more">Читать</span><span class="portrait__tag">Глубина</span>
         <span class="portrait__name">Олеся Федотова</span>
       </div>
-    </button>
+    </a>
   </li>
   <li class="person person--join reveal join--desk join--mob" style="--d:240ms">
     <a href="#contacts" aria-label="Присоединяйтесь к проекту: предложите свой знак">
@@ -3086,16 +3123,22 @@ if (worksEl && !worksEl.children.length) worksEl.innerHTML = WORKS.map((w, i) =>
   worksEl.insertBefore(li, ser);
 })();
 
+// адрес страницы автора: avtor-<имя файла портрета>.html; у БУ ХЕЕВЫХ — страница спецпроекта
+function personUrl(p) {
+  if (p.group) return 'bukhei.html';
+  return 'avtor-' + p.photo.split('/').pop().replace('-moskovskiy-soyuz-khudozhnikov.jpg', '') + '.html';
+}
+const personOf = (name) => PEOPLE.find((p) => p.n === name && p.photo);
 const peopleEl = document.getElementById('people');
 if (peopleEl && !peopleEl.children.length) peopleEl.innerHTML = PEOPLE.map((p, i) => `
   <li class="person reveal" style="--d:${(i % 3) * 120}ms">
-    <button type="button" data-person="${i}" aria-label="Об авторе: ${p.n}">
+    <a class="person__link" href="${personUrl(p)}" aria-label="${p.group ? 'Спецпроект' : 'Страница автора'}: ${p.n}">
       <div class="portrait">
         ${p.photo ? `<img src="${p.photo}" alt="${p.n}, художник, Московский союз художников" loading="lazy">` : p.empty ? `<span class="portrait__empty portrait__empty--q">?</span>` : `<span class="portrait__empty">Место для фото</span>`}
         <span class="portrait__more">Читать</span>${p.glubina ? '<span class="portrait__tag">Глубина</span>' : ''}
         <span class="portrait__name">${p.n}${p.group ? `<small>${p.group.join(" и ")}</small>` : ""}</span>
       </div>
-    </button>
+    </a>
   </li>`).join('') + `
   <li class="person person--join reveal join--desk join--mob" style="--d:240ms">
     <a href="#contacts" aria-label="Присоединяйтесь к проекту: предложите свой знак">
@@ -3142,7 +3185,7 @@ function openWork(i) {
       <div class="entry__text">
         <span class="label entry__no">${no(i)} · Знак</span>
         <h3 id="dlg-title">«${w.t}»</h3>
-        <p class="entry__author">${w.a}</p>${w.card ? '<p class="entry__orig">Фото оригинала работы</p>' : ''}
+        <p class="entry__author">${personOf(w.a) ? `<a href="${personUrl(personOf(w.a))}">${w.a}<b aria-hidden="true"> →</b></a>` : w.a}</p>${w.card ? '<p class="entry__orig">Фото оригинала работы</p>' : ''}
         <dl><div><dt>Обозначает</dt>${means}</div><div><dt>Почему понадобился знак</dt>${why}</div></dl>
       </div>
     </article>`;
