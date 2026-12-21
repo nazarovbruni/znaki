@@ -225,7 +225,7 @@ def community(h):
             f'<img src="img/glubina-gallery-logo.png" alt="Галерея и арт-сообщество «Глубина»" width="246" height="192" loading="lazy"></a>'
             f'<div><p class="community__k">{c["name"]}</p><p class="community__t">{c["text"]}</p>'
             f'<p class="community__k">Художники зала</p><ul class="community__who">{who}</ul>'
-            f'<p class="community__more">Экспозиция пополняется — в зале будут работы шести художников «Глубины».</p>'
+            f'<p class="community__more">В зале — {len(names)} художниц «Глубины» и {len(hall_works(h["n"]))} знаков.</p>'
             f'<a class="community__go" href="{c["url"]}" target="_blank" rel="noopener">galleryglubina.ru <b aria-hidden="true">↗</b></a></div></aside>')
 def hall_next(h):
     n = h['n']
