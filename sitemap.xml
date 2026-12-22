@@ -25,6 +25,7 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/chuzhakina-elena-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Чужакина, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Лиана Фролова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fomicheva-agata-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Агата Фомичева, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников</image:title></image:image>
   </url>
   <url>
@@ -100,6 +101,8 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-smeshchenie-fokusa-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Смещение фокуса», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/frolova-liana-opora-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Опора», Лиана Фролова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fomicheva-agata-tishina-pered-slovom-galereya-glubina-moskovskiy-soyuz-khudozhnikov-card.jpg</image:loc><image:title>Знак «Тишина перед словом», Агата Фомичева, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fomicheva-agata-tishina-pered-slovom-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина перед словом», Агата Фомичева, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-badoev-izmail.html</loc>
@@ -264,6 +267,14 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fedotova-olesya-spasibo-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Спасибо», Олеся Федотова, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-fomicheva-agata-galereya-glubina.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fomicheva-agata-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Агата Фомичева, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/fomicheva-agata-tishina-pered-slovom-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Тишина перед словом», Агата Фомичева, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/bukhei.html</loc>
