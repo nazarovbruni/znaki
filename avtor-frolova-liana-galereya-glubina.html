@@ -113,9 +113,6 @@
    ],
    "jobTitle": "Художник",
    "image": "https://nazarovbruni.github.io/znaki/img/artists/frolova-liana-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg",
-   "sameAs": [
-    "https://galleryglubina.ru"
-   ],
    "url": "https://nazarovbruni.github.io/znaki/avtor-frolova-liana-galereya-glubina.html"
   },
   {
@@ -796,6 +793,20 @@ dialog::backdrop { background: rgba(0,0,0,.72); }
 .arthead__dl dd { margin: 6px 0 0; font-size: 19px; line-height: 1.55; }
 .aworks .sec-head h2 { font-size: clamp(34px, 5vw, 64px); }
 .aabout { border-top: 2px solid var(--ink); }
+.abio { border-top: 2px solid var(--ink); padding: clamp(48px,7vw,96px) 0; }
+.abio .wrap { display: grid; gap: clamp(20px,4vw,64px); }
+@media (min-width:1025px) { .abio .wrap { grid-template-columns: 5fr 7fr; } .abio .wrap > div:first-child { position: sticky; top: 120px; align-self: start; } }
+.abio h2 { font-family: var(--ui); font-weight: 800; font-size: clamp(26px,3vw,42px); line-height: 1.12; margin: 8px 0 0; }
+.abio__body p { font-size: clamp(18px,1.5vw,21px); line-height: 1.6; margin: 0 0 1em; max-width: 68ch; }
+.abio__body a, .afaq a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.afaq { border-top: 2px solid var(--ink); padding: clamp(40px,6vw,80px) 0; }
+.afaq h2 { font-family: var(--ui); font-weight: 800; font-size: clamp(24px,2.6vw,36px); margin: 0 0 20px; }
+.afaq details { border: 2px solid var(--ink); border-radius: 18px; margin: 0 0 12px; background: #fff; box-shadow: 4px 4px 0 var(--ink); }
+.afaq summary { cursor: pointer; font-family: var(--ui); font-weight: 700; font-size: clamp(17px,1.4vw,20px); padding: 16px 20px; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.afaq summary::-webkit-details-marker { display: none; }
+.afaq summary::after { content: '+'; flex: none; font-weight: 800; font-size: 22px; }
+.afaq details[open] summary::after { content: '−'; }
+.afaq details p { margin: 0; padding: 0 20px 18px; font-size: clamp(17px,1.4vw,19px); line-height: 1.55; max-width: 72ch; }
 .aabout__k { margin: 0 0 18px; font-family: var(--ui); font-weight: 600; font-size: 16px; letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
 .aabout__go { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 30px; font-family: var(--ui); font-weight: 600; font-size: 17px; }
 .aabout__btn { display: inline-flex; align-items: center; gap: 12px; padding: 6px 20px 6px 6px; border: 2px solid var(--ink); border-radius: 999px; text-decoration: none; color: var(--ink); }
@@ -1478,7 +1489,25 @@ const PEOPLE = [
            ['Сообщество', 'резидент арт-сообщества <a href="https://galleryglubina.ru" target="_blank" rel="noopener">«Глубина»</a>'],
            ['Персональные выставки', '«В поисках цвета», ЦДХ (2016); «Рождение» к 870-летию Москвы, Музей современной истории России (2017); Петровский путевой дворец (2017); «Музыка цвета», МСХ (2021)'],
            ['Групповые выставки', '«Любовь и роботы», ZAYKA SPACE (2025); «Вселенское дело», Государственный Дарвиновский музей (2025–2026); «За порогом восприятия» с арт-сообществом «Глубина», ИВ РАН (2026); «Город. Эхо улиц», галерея «Богородское» (2026)'],
-           ['Сайт', '<a href="https://artsmir.ru" target="_blank" rel="noopener">artsmir.ru</a>']] },
+           ['Сайт', '<a href="https://artsmir.ru" target="_blank" rel="noopener">artsmir.ru</a>']],
+    // расширенная страница художника (только на avtor-*.html)
+    seoTitle: 'Светлана Смирнова — художница-импрессионист из Москвы, живопись · «Глубина», выставка «ЗНАКИ»',
+    seoDesc: 'Светлана Смирнова (ArtSmir) — московская художница, современный русский импрессионист: живопись о людях и природе, более 200 картин. Выставки в ЦДХ, МСХ, Музее современной истории России. Знак «Тишина» на выставке «ЗНАКИ».',
+    born: '1967', place: 'Москва', job: ['Художник', 'Живописец'],
+    knows: ['живопись', 'импрессионизм', 'пейзаж', 'портрет'],
+    same: ['https://artsmir.ru', 'https://www.facebook.com/artsmir.ru'],
+    bioH: 'Светлана Смирнова — художница, современный русский импрессионист',
+    bio: [
+      'Московская художница <strong>Светлана Смирнова</strong> пишет живопись в традиции импрессионизма. Её сайт-галерея — <a href="https://artsmir.ru" target="_blank" rel="noopener">ArtSmir (artsmir.ru)</a>. Родилась в Москве в 1967 году. Желание стать художницей появилось в детстве, и первым учителем стали акварели и графика деда. В 1984 году поступила на художественно-графический факультет педагогического института: освоила академическую живопись, работу с цветом и разные жанры.',
+      'Её ориентиры — Ван Гог, Анри Матисс и Клод Моне. Светлана Смирнова продолжает их традицию и создаёт собственную, современную версию импрессионизма: свободно работает с цветом и ловит живое состояние природы, города и человека. Две главные темы её картин — <strong>люди и природа</strong>. За 36 лет работы в мастерской она написала больше 200 картин и почти не выступает публично: о художнице говорят сами холсты.',
+      'Персональные выставки живописи Светланы Смирновой проходили в Центральном доме художника («В поисках цвета», 2016), в Музее современной истории России («Рождение», к 870-летию Москвы, 2017), в Петровском путевом дворце (2017) и в Московском союзе художников («Музыка цвета», 2021). Вместе с арт-сообществом «Глубина» она показала большую серию о воде и полётах на кайтах на выставке «За порогом восприятия» в ИВ РАН (2026), а на выставке «Город. Эхо улиц» в галерее «Богородское» (2026) — картину «Московские крыши».',
+      'На виртуальной выставке «ЗНАКИ» Секции плаката МСХ художница впервые обратилась к языку плаката и дорожного знака. Её знак «Тишина» висит в <a href="zal-4-glubina.html">Зале IV «Глубина»</a>: комар в зимней шапочке в красном круге запрещающего знака. Это знак о тишине, которая наступает, когда уходит лето, и о том, как мелкие летние досады превращаются в тёплые воспоминания.'
+    ],
+    faq: [
+      ['Кто такая художница Светлана Смирнова?', 'Московская художница-живописец, современный русский импрессионист. Пишет людей и природу, автор более 200 картин. Резидент арт-сообщества «Глубина», участница выставки «ЗНАКИ» Секции плаката Московского союза художников.'],
+      ['Где посмотреть и купить картины Светланы Смирновой?', 'Картины собраны на её сайте-галерее <a href="https://artsmir.ru" target="_blank" rel="noopener">artsmir.ru</a>, там же можно связаться с художницей по поводу покупки. Работы также показывают на выставках арт-сообщества «Глубина» в Москве.'],
+      ['Какой знак Светлана Смирнова сделала для выставки «ЗНАКИ»?', 'Знак «Тишина» — зимний комар в шапочке в красном круге. Он о тишине, которая приходит, когда кончается лето. Знак открыт в <a href="zal-4-glubina.html">Зале IV «Глубина»</a>.']
+    ] },
   { n: 'Кристина Воробьёва', ini: 'КВ', glubina: true, photo: 'img/artists/vorobyova-kristina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg',
     lead: 'Кристина Воробьёва — цифровая художница-абстракционистка, основательница VRBV™ K STUDIO. Исследует цвет, форму, движение и эмоциональное восприятие. Её работы не предлагают единственного правильного толкования: зритель свободен находить собственные ассоциации и смыслы. Работает на стыке цифрового и физического искусства — в направлении Phygital Art.',
     rows: [['Родилась', '31 марта 2000, Москва'],

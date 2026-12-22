@@ -357,8 +357,18 @@ for i, p in enumerate(P):
     if p.get('photo'):
         d['image'] = URL + p['photo']
     links = [m for k, v in p['rows'] for m in re.findall(r'href="([^"]+)"', v) if 'artanum.ru' not in m and m.rstrip('/') != 'https://tcxp.ru' and m.startswith('http')]
+    links = [m for m in links if 'galleryglubina.ru' not in m]
+    links += [m for m in p.get('same', []) if m not in links and m.rstrip('/') not in [x.rstrip('/') for x in links]]
     if links:
         d['sameAs'] = links
+    if p.get('born'):
+        d['birthDate'] = p['born']
+    if p.get('place'):
+        d['birthPlace'] = {'@type': 'Place', 'name': p['place']}
+    if p.get('job'):
+        d['jobTitle'] = p['job']
+    if p.get('knows'):
+        d['knowsAbout'] = p['knows']
     persons.append(d)
 for d, p in zip(persons, [x for x in P if not x.get('empty')]):
     if p.get('glubina'):
@@ -553,6 +563,13 @@ for i, p in enumerate(P):
         f'<section class="gallery aworks" id="znaki-avtora" aria-labelledby="aw-h"><div class="wrap">'
         f'<div class="sec-head"><h2 id="aw-h">Знаки автора</h2><p>Нажмите на знак — откроется его история: что он обозначает и зачем понадобился.</p></div>'
         f'<ul class="grid" id="works">{cards}</ul></div></section>')
+    if p.get('bio'):
+        head_html += (f'\n<section class="abio" id="o-khudozhnike" aria-labelledby="bio-h"><div class="wrap">'
+            f'<div><p class="aabout__k">О художнике</p><h2 id="bio-h">{p.get("bioH", p["n"])}</h2></div>'
+            f'<div class="abio__body">' + ''.join(f'<p>{x}</p>' for x in p['bio']) + '</div></div></section>')
+    if p.get('faq'):
+        head_html += (f'\n<section class="afaq" aria-labelledby="faq-h"><div class="wrap"><h2 id="faq-h">Вопросы о художнике</h2>'
+            + ''.join(f'<details><summary>{q}</summary><p>{a_}</p></details>' for q, a_ in p['faq']) + '</div></section>')
     head_html = re.sub(r'<img src="(img/(?:works|artists)/[^"]+\.jpg)"[^>]*>', to_picture, head_html, count=1)
     head_html = re.sub(r'<img src="(img/[^"]+)"[^>]*>', add_size, head_html)
     head_html = head_html.replace(' loading="lazy"', ' fetchpriority="high"', 1)
@@ -565,9 +582,9 @@ for i, p in enumerate(P):
     titles = ', '.join('«%s»' % w['t'] for j, w in mine if not w.get('series'))
     if p['n'] == SER_A:
         titles = 'серия «Знаки цифрового антропогенеза»' + (', ' + titles if titles else '')
-    a_title = (f'{p["n"]} — художник арт-сообщества «Глубина» · выставка «ЗНАКИ», Секция плаката МСХ' if p.get('glubina')
+    a_title = p.get('seoTitle') or (f'{p["n"]} — художник арт-сообщества «Глубина» · выставка «ЗНАКИ», Секция плаката МСХ' if p.get('glubina')
                else f'{p["n"]} — художник выставки «ЗНАКИ» · Секция плаката МСХ')
-    a_desc = (strip_tags(p['lead']).split('. ')[0].rstrip('.') + '. ' + ('Резидент галереи и арт-сообщества «Глубина». ' if p.get('glubina') else '') + 'На виртуальной выставке «ЗНАКИ» Секции плаката Московского союза художников: ' + titles + '.')
+    a_desc = p.get('seoDesc') or (strip_tags(p['lead']).split('. ')[0].rstrip('.') + '. ' + ('Резидент галереи и арт-сообщества «Глубина». ' if p.get('glubina') else '') + 'На виртуальной выставке «ЗНАКИ» Секции плаката Московского союза художников: ' + titles + '.')
     img = URL + p['photo']
     ap = set_head(ap, a_title, a_desc, au, img)
     ap = ap.replace('<meta property="og:image:alt" content="БУ ХЕЕВЫ — Евгения Михеева и Сергей Булкин в объёмных плакатах «Выбор»">',
@@ -584,6 +601,9 @@ for i, p in enumerate(P):
             {'@type': 'ListItem', 'position': 2, 'name': 'Авторы', 'item': URL + '#authors'},
             {'@type': 'ListItem', 'position': 3, 'name': p['n'], 'item': au}]},
         section, pnode, *my_art]
+    if p.get('faq'):
+        ag.append({'@type': 'FAQPage', '@id': au + '#faq', 'mainEntity': [
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': strip_tags(a_)}} for q, a_ in p['faq']]})
     lda = json.dumps({'@context': 'https://schema.org', '@graph': ag}, ensure_ascii=False, indent=1)
     ap = ap.replace('<!--JSONLD-->', '<script type="application/ld+json">\n' + lda + '\n</script>', 1)
     open(os.path.join(OUT, slug), 'w', encoding='utf-8').write(ap)
