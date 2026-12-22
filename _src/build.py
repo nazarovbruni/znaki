@@ -226,7 +226,8 @@ def community(h):
             f'<div><p class="community__k">{c["name"]}</p><p class="community__t">{c["text"]}</p>'
             f'<p class="community__k">Художники зала</p><ul class="community__who">{who}</ul>'
             f'<p class="community__more">В зале — {len(names)} художниц «Глубины» и {len(hall_works(h["n"]))} знаков.</p>'
-            f'<a class="community__go" href="{c["url"]}" target="_blank" rel="noopener">galleryglubina.ru <b aria-hidden="true">↗</b></a></div></aside>')
+            f'<a class="community__go" href="{c["url"]}" target="_blank" rel="noopener">galleryglubina.ru <b aria-hidden="true">↗</b></a>'
+            f'<a class="community__go" href="https://artelglubina.ru/" target="_blank" rel="noopener" title="Женская художественная артель «Глубина»: картины на заказ и курсы живописи">artelglubina.ru <b aria-hidden="true">↗</b></a></div></aside>')
 def hall_next(h):
     n = h['n']
     nxt = HALLS[n] if n < NH else SPEC
@@ -376,7 +377,7 @@ glubina = {'@type': ['ArtGallery', 'Organization'], '@id': URL + '#glubina',
            'name': 'Галерея «Глубина»',
            'alternateName': ['Галерея GLUBINA', 'GLUBINA', 'Арт-сообщество «Глубина»', 'Glubina Gallery'],
            'description': 'Арт-сообщество и галерея, созданные художницами и кураторами Светланой Дёминой и Юлией Назар в 2022 году.',
-           'url': 'https://galleryglubina.ru', 'foundingDate': '2022',
+           'url': 'https://galleryglubina.ru', 'foundingDate': '2022', 'sameAs': ['https://artelglubina.ru/', 'https://t.me/galleryglubina'],
            'founder': [{'@id': pid[n]} for n in ('Светлана Дёмина', 'Юлия Назар') if n in pid],
            'address': {'@type': 'PostalAddress', 'addressLocality': 'Москва', 'streetAddress': 'Фрунзенская наб., 46', 'addressCountry': 'RU'},
            'logo': URL + 'img/glubina-gallery-logo.png'}
