@@ -27,6 +27,7 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fedotova-olesya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олеся Федотова, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/fomicheva-agata-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Агата Фомичева, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/semenovykh-oleg-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олег Семеновых, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kayneanung-anastasiya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Анастасия Кайнеанунг, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников</image:title></image:image>
   </url>
   <url>
@@ -108,6 +109,9 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-v-cherte-goroda-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «В черте города», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-kruglyy-god-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Круглый год», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-prazdnik-neobkhodimo-uderzhivat-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Праздник необходимо удерживать», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-flirt-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Флирт», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-obida-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Обида», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-vlyublyonnost-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Влюблённость», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/avtor-badoev-izmail.html</loc>
@@ -291,6 +295,16 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-v-cherte-goroda-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «В черте города», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-kruglyy-god-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Круглый год», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/semenovykh-oleg-prazdnik-neobkhodimo-uderzhivat-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Праздник необходимо удерживать», Олег Семеновых, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-kayneanung-anastasiya-galereya-glubina.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kayneanung-anastasiya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Анастасия Кайнеанунг, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-flirt-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Флирт», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-obida-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Обида», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/kayneanung-anastasiya-vlyublyonnost-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Влюблённость», Анастасия Кайнеанунг, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/bukhei.html</loc>
