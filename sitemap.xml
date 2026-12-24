@@ -29,6 +29,7 @@
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/semenovykh-oleg-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Олег Семеновых, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/kayneanung-anastasiya-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Анастасия Кайнеанунг, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/sherstyuk-alina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Алина Шерстюк, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/aseeva-elena-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Асеева, художник, арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/nazar-yuliya-kurator-vystavki-znaki-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Юлия Назар, куратор выставки «ЗНАКИ», Секция плаката Московского союза художников</image:title></image:image>
   </url>
   <url>
@@ -315,6 +316,13 @@
     <priority>0.7</priority>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/sherstyuk-alina-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Алина Шерстюк, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
     <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/works/sherstyuk-alina-pokinula-chat-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Знак «Покинула чат», Алина Шерстюк, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
+  </url>
+  <url>
+    <loc>https://nazarovbruni.github.io/znaki/avtor-aseeva-elena-galereya-glubina.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://nazarovbruni.github.io/znaki/img/artists/aseeva-elena-galereya-glubina-moskovskiy-soyuz-khudozhnikov.jpg</image:loc><image:title>Елена Асеева, художник, галерея и арт-сообщество «Глубина», Московский союз художников</image:title></image:image>
   </url>
   <url>
     <loc>https://nazarovbruni.github.io/znaki/bukhei.html</loc>

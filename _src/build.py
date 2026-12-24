@@ -541,7 +541,7 @@ for i, p in enumerate(P):
     slug = person_slug(p); au = URL + slug
     mine = [(j, w) for j, w in enumerate(W) if w['a'] == p['n'] and not w.get('empty')]
     n_signs = sum(1 for j, w in mine if not w.get('series')) + (len(SER) if p['n'] == SER_A else 0)
-    halls_in = sorted({w['hall'] for j, w in mine if w.get('hall')})
+    halls_in = sorted({w['hall'] for j, w in mine if w.get('hall')} | ({p['hallSoon']} if p.get('hallSoon') else set()))
     chips = ''.join(f'<li><a href="{HALLS[h - 1]["slug"]}">{shape_svg(HALLS[h - 1]["shape"], HALLS[h - 1]["roman"], "achip__shape")}'
                     f'<span><em>Зал {HALLS[h - 1]["roman"]}</em>{HALLS[h - 1]["title"]}</span></a></li>' for h in halls_in)
     full, rest = lead_html(p)
@@ -555,7 +555,7 @@ for i, p in enumerate(P):
         f'</div></nav>\n'
         f'<header class="arthead"><div class="wrap">'
         f'<div class="arthead__photo"><div class="portrait"><img src="{p["photo"]}" alt="{p["n"]}, художник{", арт-сообщество «Глубина»" if p.get("glubina") else ", Московский союз художников"}"></div>{tag}</div>'
-        f'<div class="arthead__text"><p class="arthead__k">Автор выставки «ЗНАКИ» · {n_signs} {plural(n_signs, "знак", "знака", "знаков")}</p>'
+        f'<div class="arthead__text"><p class="arthead__k">Автор выставки «ЗНАКИ» · ' + (f'{n_signs} {plural(n_signs, "знак", "знака", "знаков")}' if n_signs else 'знак готовится') + '</p>'
         f'<h1>{p["n"]}</h1>' + (f'<p class="arthead__full">{full}</p>' if full else '') +
         (f'<ul class="achips" aria-label="Залы с работами автора">{chips}</ul>' if chips else '') +
         f'<p class="arthead__lead">{rest}</p><dl class="arthead__dl">{rows}</dl></div>'
@@ -563,6 +563,12 @@ for i, p in enumerate(P):
         f'<section class="gallery aworks" id="znaki-avtora" aria-labelledby="aw-h"><div class="wrap">'
         f'<div class="sec-head"><h2 id="aw-h">Знаки автора</h2><p>Нажмите на знак — откроется его история: что он обозначает и зачем понадобился.</p></div>'
         f'<ul class="grid" id="works">{cards}</ul></div></section>')
+    if not mine:
+        hs = HALLS[p.get('hallSoon', 4) - 1]
+        head_html = head_html.replace('<ul class="grid" id="works"></ul>',
+            f'<div class="asoon"><p class="asoon__k">Скоро</p><p class="asoon__t">Знак художницы готовится и появится в <a href="{hs["slug"]}">Зале {hs["roman"]} «{hs["title"]}»</a>.</p>'
+            f'<a class="asoon__go" href="{hs["slug"]}">Перейти в Зал {hs["roman"]} <b aria-hidden="true">→</b></a></div>')
+        head_html = head_html.replace('<p>Нажмите на знак — откроется его история: что он обозначает и зачем понадобился.</p>', '')
     if p.get('bio'):
         head_html += (f'\n<section class="abio" id="o-khudozhnike" aria-labelledby="bio-h"><div class="wrap">'
             f'<div><p class="aabout__k">О художнике</p><h2 id="bio-h">{p.get("bioH", p["n"])}</h2></div>'
