@@ -566,7 +566,7 @@ for i, p in enumerate(P):
     if not mine:
         hs = HALLS[p.get('hallSoon', 4) - 1]
         head_html = head_html.replace('<ul class="grid" id="works"></ul>',
-            f'<div class="asoon"><p class="asoon__k">Скоро</p><p class="asoon__t">Знак художницы готовится и появится в <a href="{hs["slug"]}">Зале {hs["roman"]} «{hs["title"]}»</a>.</p>'
+            f'<div class="asoon"><p class="asoon__k">Скоро</p><p class="asoon__t">' + ('Знаки художника готовятся и появятся в' if p.get('male') else 'Знак художницы готовится и появится в') + f' <a href="{hs["slug"]}">Зале {hs["roman"]} «{hs["title"]}»</a>.</p>'
             f'<a class="asoon__go" href="{hs["slug"]}">Перейти в Зал {hs["roman"]} <b aria-hidden="true">→</b></a></div>')
         head_html = head_html.replace('<p>Нажмите на знак — откроется его история: что он обозначает и зачем понадобился.</p>', '')
     if p.get('bio'):
